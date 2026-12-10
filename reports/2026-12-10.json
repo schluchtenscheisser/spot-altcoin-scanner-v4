@@ -1,0 +1,4519 @@
+{
+  "schema_version": "v1.18",
+  "meta": {
+    "date": "2026-12-10",
+    "generated_at": "2026-12-10T19:36:48.816053Z",
+    "version": "1.9",
+    "mode": "standard",
+    "run_id": "2026-12-10_1796931346194",
+    "timestamp_utc": "2026-12-10T19:35:46Z",
+    "asof_ts_ms": 1796931346194,
+    "asof_iso": "2026-12-10T19:35:46Z",
+    "stage_counts": {
+      "universe": 1209,
+      "filtered": 342,
+      "shortlist": 126,
+      "orderbook_requested": 200,
+      "orderbook_selected": 200,
+      "tradeability_passed": 126,
+      "tradeability_stopped": 74,
+      "ohlcv_symbols": 124,
+      "features": 124,
+      "reversal_scored": 122,
+      "breakout_scored": 0,
+      "pullback_scored": 124,
+      "global_top20": 20,
+      "legacy_path_enabled": 1,
+      "new_path_enabled": 1
+    },
+    "warnings": [
+      "tradeability_gate_stopped_symbols"
+    ],
+    "duration_seconds": 62.620385897999995,
+    "shortlist_size_used": 200,
+    "orderbook_top_k_used": 200,
+    "pipeline_paths": {
+      "shadow_mode": "parallel",
+      "legacy_path_enabled": true,
+      "new_path_enabled": true,
+      "primary_path": "new",
+      "primary_path_source": "config"
+    },
+    "data_freshness": {
+      "exchange_info_ts_utc": "2026-12-10T19:35:46Z",
+      "tickers_24h_ts_utc": "2026-12-10T19:35:46Z",
+      "market_cap_listings_ts_utc": "2026-12-10T19:35:46Z",
+      "asof_iso_utc": "2026-12-10T19:35:46Z",
+      "asof_ts_ms": 1796931346194
+    }
+  },
+  "summary": {
+    "reversal_count": 122,
+    "breakout_count": 0,
+    "pullback_count": 124,
+    "total_scored": 246,
+    "global_top20_count": 20,
+    "entry_state_counts_all": {
+      "early": 8,
+      "at_trigger": 0,
+      "late": 6,
+      "chased": 6,
+      "null": 0
+    },
+    "entry_state_counts_enter": {
+      "early": 0,
+      "at_trigger": 0,
+      "late": 0,
+      "chased": 0,
+      "null": 0
+    },
+    "entry_state_counts_wait": {
+      "early": 1,
+      "at_trigger": 0,
+      "late": 1,
+      "chased": 2,
+      "null": 0
+    },
+    "entry_state_counts_no_trade": {
+      "early": 7,
+      "at_trigger": 0,
+      "late": 5,
+      "chased": 4,
+      "null": 0
+    }
+  },
+  "setups": {
+    "reversals": [
+      {
+        "symbol": "SOMIUSDT",
+        "price_usdt": 0.13688,
+        "coin_name": "Somnia",
+        "market_cap": 39350761.223357104,
+        "quote_volume_24h": 204863.56599,
+        "proxy_liquidity_score": 80.351906,
+        "spread_bps": 15.350316,
+        "slippage_bps": 36.550929,
+        "liquidity_grade": "B",
+        "liquidity_insufficient": false,
+        "score": 57.91,
+        "raw_score": 72.385427,
+        "penalty_multiplier": 0.8,
+        "components": {
+          "drawdown": 0.0,
+          "base": 59.74,
+          "reclaim": 100.0,
+          "volume": 48.21
+        },
+        "penalties": {
+          "low_liquidity": 0.8
+        },
+        "flags": [
+          "low_liquidity"
+        ],
+        "risk_flags": [],
+        "reasons": [
+          "Volume source used: mexc",
+          "Reclaimed EMAs (10.3% above EMA50)",
+          "Moderate volume (2.2x)",
+          "⚠️ Low liquidity"
+        ],
+        "volume_source_used": "mexc",
+        "entry_ready": true,
+        "entry_readiness_reasons": [],
+        "setup_subtype": "reversal_base_reclaim",
+        "reclaim_confirmed": true,
+        "retest_reclaimed": true,
+        "invalidation_anchor_price": 0.10668,
+        "invalidation_anchor_type": "base_low",
+        "invalidation_derivable": true,
+        "analysis": {
+          "trade_levels": {
+            "entry_trigger": 0.13161859883939714,
+            "invalidation": 0.10668,
+            "targets": [
+              0.15655719767879428,
+              0.18149579651819142,
+              0.20643439535758856
+            ],
+            "atr_value": 0.015047079758857204
+          }
+        },
+        "stop_price_initial": 0.10668,
+        "stop_source": "invalidation",
+        "risk_pct_to_stop": 18.947625228731972,
+        "rr_to_target_1": 1.0,
+        "rr_to_target_2": 2.0,
+        "rr_to_target_3": 3.0,
+        "risk_acceptable": true,
+        "discovery": false,
+        "discovery_age_days": 490,
+        "discovery_source": "cmc_date_added",
+        "global_volume_24h_usd": 15411499.145591019,
+        "turnover_24h": 0.3916442443924908,
+        "mexc_share_24h": 0.013292903179286627,
+        "spread_pct": 0.1535031614341696,
+        "depth_bid_1pct_usd": 38740.7386506,
+        "depth_ask_1pct_usd": 46897.6768156,
+        "slippage_bps_5k": 14.61419,
+        "slippage_bps_20k": 36.550929,
+        "tradeability_class": "MARGINAL",
+        "execution_mode": "none",
+        "rank": 1
+      },
+      {
+        "symbol": "ALLOUSDT",
+        "price_usdt": 0.12854,
+        "coin_name": "Allora",
+        "market_cap": 25723208.036633503,
+        "quote_volume_24h": 166387.36607,
+        "proxy_liquidity_score": 78.592375,
+        "spread_bps": 6.999806,
+        "slippage_bps": 36.43598,
+        "liquidity_grade": "B",
+        "liquidity_insufficient": false,
+        "score": 56.0,
+        "raw_score": 70.0,
+        "penalty_multiplier": 0.8,
+        "components": {
+          "drawdown": 91.31,
+          "base": 0.0,
+          "reclaim": 100.0,
+          "volume": 100.0
+        },
+        "penalties": {
+          "low_liquidity": 0.8
+        },
+        "flags": [
+          "low_liquidity"
+        ],
+        "risk_flags": [],
+        "reasons": [
+          "Volume source used: mexc",
+          "Strong drawdown setup (48.3% from ATH)",
+          "No base detected (still declining)",
+          "Reclaimed EMAs (7.0% above EMA50)",
+          "Strong volume (3.1x average)",
+          "⚠️ Low liquidity"
+        ],
+        "volume_source_used": "mexc",
+        "entry_ready": true,
+        "entry_readiness_reasons": [],
+        "setup_subtype": "reversal_base_reclaim",
+        "reclaim_confirmed": true,
+        "retest_reclaimed": true,
+        "invalidation_anchor_price": 0.10704,
+        "invalidation_anchor_type": "base_low",
+        "invalidation_derivable": true,
+        "analysis": {
+          "trade_levels": {
+            "entry_trigger": 0.12088731122208657,
+            "invalidation": 0.10704,
+            "targets": [
+              0.13473462244417314,
+              0.1485819336662597,
+              0.16242924488834629
+            ],
+            "atr_value": 0.01820160972398721
+          }
+        },
+        "stop_price_initial": 0.10704,
+        "stop_source": "invalidation",
+        "risk_pct_to_stop": 11.454726788196291,
+        "rr_to_target_1": 1.0,
+        "rr_to_target_2": 2.0,
+        "rr_to_target_3": 3.0,
+        "risk_acceptable": true,
+        "discovery": false,
+        "discovery_age_days": 395,
+        "discovery_source": "cmc_date_added",
+        "global_volume_24h_usd": 104337288.1611069,
+        "turnover_24h": 4.056153805253053,
+        "mexc_share_24h": 0.001594706638465452,
+        "spread_pct": 0.06999805560957165,
+        "depth_bid_1pct_usd": 67215.3720085,
+        "depth_ask_1pct_usd": 38187.4863614,
+        "slippage_bps_5k": 13.704095,
+        "slippage_bps_20k": 36.43598,
+        "tradeability_class": "MARGINAL",
+        "execution_mode": "none",
+        "rank": 2
+      },
+      {
+        "symbol": "FIGHTUSDT",
+        "price_usdt": 0.031243,
+        "coin_name": "FIGHT",
+        "market_cap": 94627063.86791502,
+        "quote_volume_24h": 693863.056207,
+        "proxy_liquidity_score": 87.683284,
+        "spread_bps": 25.339599,
+        "slippage_bps": 1825.047615,
+        "liquidity_grade": "D",
+        "liquidity_insufficient": false,
+        "score": 55.74,
+        "raw_score": 79.625822,
+        "penalty_multiplier": 0.7,
+        "components": {
+          "drawdown": 0.0,
+          "base": 62.15,
+          "reclaim": 83.66,
+          "volume": 91.72
+        },
+        "penalties": {
+          "overextension": 0.7
+        },
+        "flags": [
+          "overextended"
+        ],
+        "risk_flags": [],
+        "reasons": [
+          "Volume source used: mexc",
+          "Clean base formation detected",
+          "Reclaimed EMAs (172.6% above EMA50)",
+          "Strong volume (2.9x average)",
+          "⚠️ Overextended (172.6% above EMA50)"
+        ],
+        "volume_source_used": "mexc",
+        "entry_ready": true,
+        "entry_readiness_reasons": [],
+        "setup_subtype": "reversal_base_reclaim",
+        "reclaim_confirmed": true,
+        "retest_reclaimed": true,
+        "invalidation_anchor_price": 0.002537,
+        "invalidation_anchor_type": "base_low",
+        "invalidation_derivable": true,
+        "analysis": {
+          "trade_levels": {
+            "entry_trigger": 0.016193794033819365,
+            "invalidation": 0.002537,
+            "targets": [
+              0.02985058806763873,
+              0.04350738210145809,
+              0.05716417613527745
+            ],
+            "atr_value": 0.004716230224555828
+          }
+        },
+        "stop_price_initial": 0.002537,
+        "stop_source": "invalidation",
+        "risk_pct_to_stop": 84.33350458390608,
+        "rr_to_target_1": 1.0,
+        "rr_to_target_2": 1.9999999999999998,
+        "rr_to_target_3": 3.0,
+        "risk_acceptable": false,
+        "discovery": false,
+        "discovery_age_days": 387,
+        "discovery_source": "cmc_date_added",
+        "global_volume_24h_usd": 35217013.14497206,
+        "turnover_24h": 0.3721663941103536,
+        "mexc_share_24h": 0.01970249587466968,
+        "spread_pct": 0.2533959873622735,
+        "depth_bid_1pct_usd": 1251.75825904,
+        "depth_ask_1pct_usd": 385.47764352,
+        "slippage_bps_5k": 140.238795,
+        "slippage_bps_20k": 1825.047615,
+        "tradeability_class": "MARGINAL",
+        "execution_mode": "none",
+        "rank": 3
+      },
+      {
+        "symbol": "MBGUSDT",
+        "price_usdt": 0.1034,
+        "coin_name": "MultiBank Group",
+        "market_cap": 34055978.68677483,
+        "quote_volume_24h": 1683336.1564,
+        "proxy_liquidity_score": 91.495601,
+        "spread_bps": 38.68472,
+        "slippage_bps": 173.822924,
+        "liquidity_grade": "D",
+        "liquidity_insufficient": false,
+        "score": 53.9,
+        "raw_score": 53.904996,
+        "penalty_multiplier": 1.0,
+        "components": {
+          "drawdown": 0.0,
+          "base": 97.36,
+          "reclaim": 60.0,
+          "volume": 2.33
+        },
+        "penalties": {},
+        "flags": [],
+        "risk_flags": [],
+        "reasons": [
+          "Volume source used: mexc",
+          "Clean base formation detected",
+          "Partial reclaim in progress"
+        ],
+        "volume_source_used": "mexc",
+        "entry_ready": true,
+        "entry_readiness_reasons": [],
+        "setup_subtype": "reversal_base_reclaim",
+        "reclaim_confirmed": true,
+        "retest_reclaimed": true,
+        "invalidation_anchor_price": 0.101,
+        "invalidation_anchor_type": "base_low",
+        "invalidation_derivable": true,
+        "analysis": {
+          "trade_levels": {
+            "entry_trigger": 0.1033672648451838,
+            "invalidation": 0.101,
+            "targets": [
+              0.10573452969036759,
+              0.10810179453555138,
+              0.11046905938073517
+            ],
+            "atr_value": 0.0018965720010940578
+          }
+        },
+        "stop_price_initial": 0.101,
+        "stop_source": "invalidation",
+        "risk_pct_to_stop": 2.2901494479217517,
+        "rr_to_target_1": 1.0,
+        "rr_to_target_2": 2.0,
+        "rr_to_target_3": 3.0,
+        "risk_acceptable": false,
+        "discovery": false,
+        "discovery_age_days": 511,
+        "discovery_source": "cmc_date_added",
+        "global_volume_24h_usd": 6209749.674707553,
+        "turnover_24h": 0.1823394867556405,
+        "mexc_share_24h": 0.27107955144412105,
+        "spread_pct": 0.38684719535783135,
+        "depth_bid_1pct_usd": 1026.662922,
+        "depth_ask_1pct_usd": 1579.720463,
+        "slippage_bps_5k": 122.203725,
+        "slippage_bps_20k": 173.822924,
+        "tradeability_class": "MARGINAL",
+        "execution_mode": "none",
+        "rank": 4
+      },
+      {
+        "symbol": "MXUSDT",
+        "price_usdt": 1.4401,
+        "coin_name": "MX Token",
+        "market_cap": 132160655.8102118,
+        "quote_volume_24h": 829766.7629,
+        "proxy_liquidity_score": 88.269795,
+        "spread_bps": 0.694372,
+        "slippage_bps": 26.807158,
+        "liquidity_grade": "B",
+        "liquidity_insufficient": false,
+        "score": 51.08,
+        "raw_score": 51.082066,
+        "penalty_multiplier": 1.0,
+        "components": {
+          "drawdown": 0.0,
+          "base": 97.84,
+          "reclaim": 54.33,
+          "volume": 0.0
+        },
+        "penalties": {},
+        "flags": [],
+        "risk_flags": [],
+        "reasons": [
+          "Volume source used: mexc",
+          "Clean base formation detected",
+          "Partial reclaim in progress"
+        ],
+        "volume_source_used": "mexc",
+        "entry_ready": false,
+        "entry_readiness_reasons": [
+          "retest_not_reclaimed"
+        ],
+        "setup_subtype": "reversal_base_reclaim",
+        "reclaim_confirmed": false,
+        "retest_reclaimed": false,
+        "invalidation_anchor_price": 1.4091,
+        "invalidation_anchor_type": "base_low",
+        "invalidation_derivable": true,
+        "analysis": {
+          "trade_levels": {
+            "entry_trigger": 1.4230308063255022,
+            "invalidation": 1.4091,
+            "targets": [
+              1.4369616126510043,
+              1.4508924189765064,
+              1.4648232253020086
+            ],
+            "atr_value": 0.01133210785222466
+          }
+        },
+        "stop_price_initial": 1.4091,
+        "stop_source": "invalidation",
+        "risk_pct_to_stop": 0.9789532498930054,
+        "rr_to_target_1": 1.0,
+        "rr_to_target_2": 2.0,
+        "rr_to_target_3": 3.0,
+        "risk_acceptable": false,
+        "discovery": false,
+        "discovery_age_days": 2634,
+        "discovery_source": "cmc_date_added",
+        "global_volume_24h_usd": 4419269.671172169,
+        "turnover_24h": 0.03343861790091617,
+        "mexc_share_24h": 0.18776106113477167,
+        "spread_pct": 0.006943721140158246,
+        "depth_bid_1pct_usd": 31369.61802,
+        "depth_ask_1pct_usd": 33713.630278000004,
+        "slippage_bps_5k": 6.578662,
+        "slippage_bps_20k": 26.807158,
+        "tradeability_class": "MARGINAL",
+        "execution_mode": "none",
+        "rank": 5
+      },
+      {
+        "symbol": "VRUSDT",
+        "price_usdt": 0.001718,
+        "coin_name": "Victoria VR",
+        "market_cap": 28838479.488890752,
+        "quote_volume_24h": 425088.128805,
+        "proxy_liquidity_score": 85.923754,
+        "spread_bps": 5.819028,
+        "slippage_bps": 16976.35768,
+        "liquidity_grade": "D",
+        "liquidity_insufficient": false,
+        "score": 49.16,
+        "raw_score": 61.451691,
+        "penalty_multiplier": 0.8,
+        "components": {
+          "drawdown": 0.0,
+          "base": 98.01,
+          "reclaim": 80.12,
+          "volume": 0.0
+        },
+        "penalties": {
+          "low_liquidity": 0.8
+        },
+        "flags": [
+          "low_liquidity"
+        ],
+        "risk_flags": [],
+        "reasons": [
+          "Volume source used: mexc",
+          "Clean base formation detected",
+          "Reclaimed EMAs (2.4% above EMA50)",
+          "⚠️ Low liquidity"
+        ],
+        "volume_source_used": "mexc",
+        "entry_ready": true,
+        "entry_readiness_reasons": [],
+        "setup_subtype": "reversal_base_reclaim",
+        "reclaim_confirmed": true,
+        "retest_reclaimed": true,
+        "invalidation_anchor_price": 0.001456,
+        "invalidation_anchor_type": "base_low",
+        "invalidation_derivable": true,
+        "analysis": {
+          "trade_levels": {
+            "entry_trigger": 0.0016616111467471246,
+            "invalidation": 0.001456,
+            "targets": [
+              0.001867222293494249,
+              0.0020728334402413734,
+              0.002278444586988498
+            ],
+            "atr_value": 6.179472908902749e-05
+          }
+        },
+        "stop_price_initial": 0.001456,
+        "stop_source": "invalidation",
+        "risk_pct_to_stop": 12.374203624574974,
+        "rr_to_target_1": 1.0,
+        "rr_to_target_2": 1.999999999999999,
+        "rr_to_target_3": 2.999999999999999,
+        "risk_acceptable": true,
+        "discovery": false,
+        "discovery_age_days": 1847,
+        "discovery_source": "cmc_date_added",
+        "global_volume_24h_usd": 1196434.8234225598,
+        "turnover_24h": 0.04148744471370115,
+        "mexc_share_24h": 0.3552956838793602,
+        "spread_pct": 0.058190282222876505,
+        "depth_bid_1pct_usd": 2041.8188538,
+        "depth_ask_1pct_usd": 3719.08886655,
+        "slippage_bps_5k": 463.836193,
+        "slippage_bps_20k": 16976.35768,
+        "tradeability_class": "MARGINAL",
+        "execution_mode": "none",
+        "rank": 6
+      },
+      {
+        "symbol": "VVVUSDT",
+        "price_usdt": 24.5113,
+        "coin_name": "Venice Token",
+        "market_cap": 1217867843.6846416,
+        "quote_volume_24h": 113118.562,
+        "proxy_liquidity_score": 74.780059,
+        "spread_bps": 15.099206,
+        "slippage_bps": 95.125163,
+        "liquidity_grade": "C",
+        "liquidity_insufficient": false,
+        "score": 44.53,
+        "raw_score": 55.665131,
+        "penalty_multiplier": 0.8,
+        "components": {
+          "drawdown": 0.0,
+          "base": 83.93,
+          "reclaim": 73.64,
+          "volume": 3.44
+        },
+        "penalties": {
+          "low_liquidity": 0.8
+        },
+        "flags": [
+          "low_liquidity"
+        ],
+        "risk_flags": [],
+        "reasons": [
+          "Volume source used: mexc",
+          "Clean base formation detected",
+          "Reclaimed EMAs (6.7% above EMA50)",
+          "⚠️ Low liquidity"
+        ],
+        "volume_source_used": "mexc",
+        "entry_ready": true,
+        "entry_readiness_reasons": [],
+        "setup_subtype": "reversal_base_reclaim",
+        "reclaim_confirmed": true,
+        "retest_reclaimed": true,
+        "invalidation_anchor_price": 16.7713,
+        "invalidation_anchor_type": "base_low",
+        "invalidation_derivable": true,
+        "analysis": {
+          "trade_levels": {
+            "entry_trigger": 23.74511119096731,
+            "invalidation": 16.7713,
+            "targets": [
+              30.71892238193462,
+              37.69273357290193,
+              44.66654476386924
+            ],
+            "atr_value": 2.7246330184226606
+          }
+        },
+        "stop_price_initial": 16.7713,
+        "stop_source": "invalidation",
+        "risk_pct_to_stop": 29.36946108561565,
+        "rr_to_target_1": 1.0,
+        "rr_to_target_2": 1.9999999999999996,
+        "rr_to_target_3": 2.9999999999999996,
+        "risk_acceptable": false,
+        "discovery": false,
+        "discovery_age_days": 681,
+        "discovery_source": "cmc_date_added",
+        "global_volume_24h_usd": 52500727.81457125,
+        "turnover_24h": 0.04310872323858314,
+        "mexc_share_24h": 0.002154609406550068,
+        "spread_pct": 0.1509920586338852,
+        "depth_bid_1pct_usd": 2099.208771,
+        "depth_ask_1pct_usd": 3449.722918,
+        "slippage_bps_5k": 79.288654,
+        "slippage_bps_20k": 95.125163,
+        "tradeability_class": "MARGINAL",
+        "execution_mode": "none",
+        "rank": 7
+      },
+      {
+        "symbol": "STRKUSDT",
+        "price_usdt": 0.04423,
+        "coin_name": "Starknet",
+        "market_cap": 349409652.57699215,
+        "quote_volume_24h": 2497981.74673,
+        "proxy_liquidity_score": 92.668622,
+        "spread_bps": 11.293055,
+        "slippage_bps": null,
+        "liquidity_grade": "D",
+        "liquidity_insufficient": true,
+        "score": 43.47,
+        "raw_score": 43.468974,
+        "penalty_multiplier": 1.0,
+        "components": {
+          "drawdown": 100.0,
+          "base": 0.0,
+          "reclaim": 100.0,
+          "volume": 11.56
+        },
+        "penalties": {},
+        "flags": [],
+        "risk_flags": [],
+        "reasons": [
+          "Volume source used: mexc",
+          "Strong drawdown setup (65.0% from ATH)",
+          "No base detected (still declining)",
+          "Reclaimed EMAs (7.4% above EMA50)"
+        ],
+        "volume_source_used": "mexc",
+        "entry_ready": true,
+        "entry_readiness_reasons": [],
+        "setup_subtype": "reversal_base_reclaim",
+        "reclaim_confirmed": true,
+        "retest_reclaimed": true,
+        "invalidation_anchor_price": 0.0273,
+        "invalidation_anchor_type": "base_low",
+        "invalidation_derivable": true,
+        "analysis": {
+          "trade_levels": {
+            "entry_trigger": 0.04012267186466169,
+            "invalidation": 0.0273,
+            "targets": [
+              0.05294534372932337,
+              0.06576801559398507,
+              0.07859068745864675
+            ],
+            "atr_value": 0.009250782072023721
+          }
+        },
+        "stop_price_initial": 0.0273,
+        "stop_source": "invalidation",
+        "risk_pct_to_stop": 31.958668923929118,
+        "rr_to_target_1": 0.9999999999999998,
+        "rr_to_target_2": 2.0000000000000004,
+        "rr_to_target_3": 3.0000000000000004,
+        "risk_acceptable": false,
+        "discovery": false,
+        "discovery_age_days": 1024,
+        "discovery_source": "cmc_date_added",
+        "global_volume_24h_usd": 187024081.37118992,
+        "turnover_24h": 0.5352573404650843,
+        "mexc_share_24h": 0.013356471147542825,
+        "spread_pct": 0.11293054771315965,
+        "depth_bid_1pct_usd": 1510.2078457,
+        "depth_ask_1pct_usd": 2109.831467,
+        "slippage_bps_5k": 391.661226,
+        "slippage_bps_20k": null,
+        "tradeability_class": "MARGINAL",
+        "execution_mode": "none",
+        "rank": 8
+      },
+      {
+        "symbol": "SPCXXUSDT",
+        "price_usdt": 138.35,
+        "coin_name": "SpaceX tokenized stock (xStock)",
+        "market_cap": 82250984.20630099,
+        "quote_volume_24h": 60393.84,
+        "proxy_liquidity_score": 50.146628,
+        "spread_bps": 21.702959,
+        "slippage_bps": 1108.590767,
+        "liquidity_grade": "D",
+        "liquidity_insufficient": false,
+        "score": 41.39,
+        "raw_score": 51.743361,
+        "penalty_multiplier": 0.8,
+        "components": {
+          "drawdown": 0.0,
+          "base": 91.55,
+          "reclaim": 60.69,
+          "volume": 0.0
+        },
+        "penalties": {
+          "low_liquidity": 0.8
+        },
+        "flags": [
+          "low_liquidity"
+        ],
+        "risk_flags": [],
+        "reasons": [
+          "Volume source used: mexc",
+          "Clean base formation detected",
+          "Reclaimed EMAs (0.8% above EMA50)",
+          "⚠️ Low liquidity"
+        ],
+        "volume_source_used": "mexc",
+        "entry_ready": true,
+        "entry_readiness_reasons": [],
+        "setup_subtype": "reversal_base_reclaim",
+        "reclaim_confirmed": true,
+        "retest_reclaimed": true,
+        "invalidation_anchor_price": 114.74,
+        "invalidation_anchor_type": "base_low",
+        "invalidation_derivable": true,
+        "analysis": {
+          "trade_levels": {
+            "entry_trigger": 134.35465259750427,
+            "invalidation": 114.74,
+            "targets": [
+              153.96930519500853,
+              173.58395779251282,
+              193.1986103900171
+            ],
+            "atr_value": 6.752646259968991
+          }
+        },
+        "stop_price_initial": 114.74,
+        "stop_source": "invalidation",
+        "risk_pct_to_stop": 14.599161412195583,
+        "rr_to_target_1": 0.9999999999999992,
+        "rr_to_target_2": 2.0,
+        "rr_to_target_3": 3.000000000000001,
+        "risk_acceptable": true,
+        "discovery": false,
+        "discovery_age_days": 185,
+        "discovery_source": "cmc_date_added",
+        "global_volume_24h_usd": 12439421.902788503,
+        "turnover_24h": 0.15123736235894863,
+        "mexc_share_24h": 0.004855035906971023,
+        "spread_pct": 0.2170295883672017,
+        "depth_bid_1pct_usd": 14668.67305,
+        "depth_ask_1pct_usd": 8873.93748,
+        "slippage_bps_5k": 34.745074,
+        "slippage_bps_20k": 1108.590767,
+        "tradeability_class": "MARGINAL",
+        "execution_mode": "none",
+        "rank": 9
+      },
+      {
+        "symbol": "APEPEUSDT",
+        "price_usdt": 1.4795e-06,
+        "coin_name": "Ape and Pepe",
+        "market_cap": 310265893.38451946,
+        "quote_volume_24h": 61864.5603430899,
+        "proxy_liquidity_score": 53.958944,
+        "spread_bps": 4.055698,
+        "slippage_bps": null,
+        "liquidity_grade": "D",
+        "liquidity_insufficient": true,
+        "score": 40.51,
+        "raw_score": 50.643461,
+        "penalty_multiplier": 0.8,
+        "components": {
+          "drawdown": 0.0,
+          "base": 88.81,
+          "reclaim": 60.0,
+          "volume": 0.0
+        },
+        "penalties": {
+          "low_liquidity": 0.8
+        },
+        "flags": [
+          "low_liquidity"
+        ],
+        "risk_flags": [],
+        "reasons": [
+          "Volume source used: mexc",
+          "Clean base formation detected",
+          "Partial reclaim in progress",
+          "⚠️ Low liquidity"
+        ],
+        "volume_source_used": "mexc",
+        "entry_ready": true,
+        "entry_readiness_reasons": [],
+        "setup_subtype": "reversal_base_reclaim",
+        "reclaim_confirmed": true,
+        "retest_reclaimed": true,
+        "invalidation_anchor_price": 9.945e-07,
+        "invalidation_anchor_type": "base_low",
+        "invalidation_derivable": true,
+        "analysis": {
+          "trade_levels": {
+            "entry_trigger": 1.441713689606623e-06,
+            "invalidation": 9.945e-07,
+            "targets": [
+              1.8889273792132462e-06,
+              2.3361410688198693e-06,
+              2.7833547584264924e-06
+            ],
+            "atr_value": 1.0879025716161087e-07
+          }
+        },
+        "stop_price_initial": 9.945e-07,
+        "stop_source": "invalidation",
+        "risk_pct_to_stop": 31.019590979166402,
+        "rr_to_target_1": 1.0,
+        "rr_to_target_2": 2.0,
+        "rr_to_target_3": 3.0,
+        "risk_acceptable": false,
+        "discovery": false,
+        "discovery_age_days": 869,
+        "discovery_source": "cmc_date_added",
+        "global_volume_24h_usd": 10502146.411223952,
+        "turnover_24h": 0.033848858785804105,
+        "mexc_share_24h": 0.00589065872067575,
+        "spread_pct": 0.04055698256050055,
+        "depth_bid_1pct_usd": 30.2771459052,
+        "depth_ask_1pct_usd": 47.2859280219,
+        "slippage_bps_5k": null,
+        "slippage_bps_20k": null,
+        "tradeability_class": "MARGINAL",
+        "execution_mode": "none",
+        "rank": 10
+      }
+    ],
+    "breakouts": [],
+    "breakout_immediate_1_5d": [],
+    "breakout_retest_1_5d": [],
+    "pullbacks": [
+      {
+        "symbol": "FIGHTUSDT",
+        "price_usdt": 0.031243,
+        "coin_name": "FIGHT",
+        "market_cap": 94627063.86791502,
+        "quote_volume_24h": 693863.056207,
+        "proxy_liquidity_score": 87.683284,
+        "spread_bps": 25.339599,
+        "slippage_bps": 1825.047615,
+        "liquidity_grade": "D",
+        "liquidity_insufficient": false,
+        "score": 64.73,
+        "raw_score": 64.731734,
+        "penalty_multiplier": 1.0,
+        "components": {
+          "trend": 100.0,
+          "pullback": 20.0,
+          "rebound": 83.66,
+          "volume": 100.0
+        },
+        "penalties": {},
+        "flags": [],
+        "risk_flags": [],
+        "reasons": [
+          "Volume source used: mexc",
+          "Strong uptrend (172.6% above EMA50)",
+          "No clear pullback",
+          "Strong rebound (37.8% in 3d)",
+          "Strong volume (2.9x)"
+        ],
+        "volume_source_used": "mexc",
+        "entry_ready": true,
+        "entry_readiness_reasons": [],
+        "setup_subtype": "pullback_to_ema",
+        "rebound_confirmed": true,
+        "retest_reclaimed": true,
+        "invalidation_anchor_price": 0.022549313875723717,
+        "invalidation_anchor_type": "support_level",
+        "invalidation_derivable": true,
+        "analysis": {
+          "trade_levels": {
+            "entry_zone": {
+              "center": 0.026169278178828876,
+              "lower": 0.025907585397040588,
+              "upper": 0.026430970960617164,
+              "tolerance_pct": 1.0
+            },
+            "invalidation": 0.022549313875723717,
+            "targets": [
+              0.029789242481934035,
+              0.0334092067850392,
+              0.03702917108814435
+            ],
+            "atr_value": 0.0029367296740986097
+          }
+        },
+        "stop_price_initial": 0.022549313875723717,
+        "stop_source": "invalidation",
+        "risk_pct_to_stop": 13.83287792031549,
+        "rr_to_target_1": 1.0,
+        "rr_to_target_2": 2.000000000000001,
+        "rr_to_target_3": 3.0,
+        "risk_acceptable": false,
+        "discovery": false,
+        "discovery_age_days": 387,
+        "discovery_source": "cmc_date_added",
+        "global_volume_24h_usd": 35217013.14497206,
+        "turnover_24h": 0.3721663941103536,
+        "mexc_share_24h": 0.01970249587466968,
+        "spread_pct": 0.2533959873622735,
+        "depth_bid_1pct_usd": 1251.75825904,
+        "depth_ask_1pct_usd": 385.47764352,
+        "slippage_bps_5k": 140.238795,
+        "slippage_bps_20k": 1825.047615,
+        "tradeability_class": "MARGINAL",
+        "execution_mode": "none",
+        "rank": 1
+      },
+      {
+        "symbol": "VRUSDT",
+        "price_usdt": 0.001718,
+        "coin_name": "Victoria VR",
+        "market_cap": 28838479.488890752,
+        "quote_volume_24h": 425088.128805,
+        "proxy_liquidity_score": 85.923754,
+        "spread_bps": 5.819028,
+        "slippage_bps": 16976.35768,
+        "liquidity_grade": "D",
+        "liquidity_insufficient": false,
+        "score": 56.34,
+        "raw_score": 70.424038,
+        "penalty_multiplier": 0.8,
+        "components": {
+          "trend": 60.0,
+          "pullback": 100.0,
+          "rebound": 32.12,
+          "volume": 0.0
+        },
+        "penalties": {
+          "low_liquidity": 0.8
+        },
+        "flags": [
+          "low_liquidity"
+        ],
+        "risk_flags": [],
+        "reasons": [
+          "Volume source used: mexc",
+          "Moderate uptrend (2.4% above EMA50)",
+          "At support level (0.2% from EMA20)",
+          "Moderate rebound",
+          "⚠️ Low liquidity"
+        ],
+        "volume_source_used": "mexc",
+        "entry_ready": true,
+        "entry_readiness_reasons": [],
+        "setup_subtype": "pullback_to_ema",
+        "rebound_confirmed": true,
+        "retest_reclaimed": true,
+        "invalidation_anchor_price": 0.0016690819021620313,
+        "invalidation_anchor_type": "support_level",
+        "invalidation_derivable": true,
+        "analysis": {
+          "trade_levels": {
+            "entry_zone": {
+              "center": 0.0016750766775671588,
+              "lower": 0.0016583259107914871,
+              "upper": 0.0016918274443428305,
+              "tolerance_pct": 1.0
+            },
+            "invalidation": 0.0016690819021620313,
+            "targets": [
+              0.0016810714529722863,
+              0.0016870662283774139,
+              0.0016930610037825414
+            ],
+            "atr_value": 3.8313598608251994e-05
+          }
+        },
+        "stop_price_initial": 0.0016690819021620313,
+        "stop_source": "invalidation",
+        "risk_pct_to_stop": 0.3578806561759427,
+        "rr_to_target_1": 1.0,
+        "rr_to_target_2": 2.0,
+        "rr_to_target_3": 3.0,
+        "risk_acceptable": false,
+        "discovery": false,
+        "discovery_age_days": 1847,
+        "discovery_source": "cmc_date_added",
+        "global_volume_24h_usd": 1196434.8234225598,
+        "turnover_24h": 0.04148744471370115,
+        "mexc_share_24h": 0.3552956838793602,
+        "spread_pct": 0.058190282222876505,
+        "depth_bid_1pct_usd": 2041.8188538,
+        "depth_ask_1pct_usd": 3719.08886655,
+        "slippage_bps_5k": 463.836193,
+        "slippage_bps_20k": 16976.35768,
+        "tradeability_class": "MARGINAL",
+        "execution_mode": "none",
+        "rank": 2
+      },
+      {
+        "symbol": "ALGOUSDT",
+        "price_usdt": 0.09893,
+        "coin_name": "Algorand",
+        "market_cap": 899133126.6890715,
+        "quote_volume_24h": 112599.22737,
+        "proxy_liquidity_score": 74.486804,
+        "spread_bps": 30.447579,
+        "slippage_bps": 96.613853,
+        "liquidity_grade": "C",
+        "liquidity_insufficient": false,
+        "score": 54.4,
+        "raw_score": 68.0,
+        "penalty_multiplier": 0.8,
+        "components": {
+          "trend": 60.0,
+          "pullback": 100.0,
+          "rebound": 20.0,
+          "volume": 0.0
+        },
+        "penalties": {
+          "low_liquidity": 0.8
+        },
+        "flags": [
+          "low_liquidity"
+        ],
+        "risk_flags": [],
+        "reasons": [
+          "Volume source used: mexc",
+          "Moderate uptrend (1.1% above EMA50)",
+          "At support level (0.1% from EMA20)",
+          "No rebound yet",
+          "⚠️ Low liquidity"
+        ],
+        "volume_source_used": "mexc",
+        "entry_ready": false,
+        "entry_readiness_reasons": [
+          "rebound_not_confirmed"
+        ],
+        "setup_subtype": "pullback_to_ema",
+        "rebound_confirmed": false,
+        "retest_reclaimed": false,
+        "invalidation_anchor_price": 0.10001600638898393,
+        "invalidation_anchor_type": "support_level",
+        "invalidation_derivable": true,
+        "analysis": {
+          "trade_levels": {
+            "entry_zone": {
+              "center": 0.09935013690560929,
+              "lower": 0.09835663553655319,
+              "upper": 0.10034363827466539,
+              "tolerance_pct": 1.0
+            },
+            "invalidation": 0.10001600638898393,
+            "targets": [
+              0.10970868223530271,
+              0.12006722756499613,
+              0.13042577289468954
+            ],
+            "atr_value": 0.00517927266484671
+          }
+        },
+        "stop_price_initial": 0.08899159157591587,
+        "stop_source": "atr_fallback",
+        "risk_pct_to_stop": 10.426302018622161,
+        "rr_to_target_1": 1.0,
+        "rr_to_target_2": 2.0,
+        "rr_to_target_3": 2.9999999999999987,
+        "risk_acceptable": true,
+        "discovery": false,
+        "discovery_age_days": 2730,
+        "discovery_source": "cmc_date_added",
+        "global_volume_24h_usd": 101502841.60767259,
+        "turnover_24h": 0.11288966961037483,
+        "mexc_share_24h": 0.0011093209370947172,
+        "spread_pct": 0.30447579417437187,
+        "depth_bid_1pct_usd": 1583.6865125,
+        "depth_ask_1pct_usd": 50358.0944447,
+        "slippage_bps_5k": 91.117883,
+        "slippage_bps_20k": 96.613853,
+        "tradeability_class": "MARGINAL",
+        "execution_mode": "none",
+        "rank": 3
+      },
+      {
+        "symbol": "MBGUSDT",
+        "price_usdt": 0.1034,
+        "coin_name": "MultiBank Group",
+        "market_cap": 34055978.68677483,
+        "quote_volume_24h": 1683336.1564,
+        "proxy_liquidity_score": 91.495601,
+        "spread_bps": 38.68472,
+        "slippage_bps": 173.822924,
+        "liquidity_grade": "D",
+        "liquidity_insufficient": false,
+        "score": 49.6,
+        "raw_score": 49.6,
+        "penalty_multiplier": 1.0,
+        "components": {
+          "trend": 20.0,
+          "pullback": 100.0,
+          "rebound": 8.0,
+          "volume": 23.49
+        },
+        "penalties": {},
+        "flags": [],
+        "risk_flags": [],
+        "reasons": [
+          "Volume source used: mexc",
+          "Weak/no uptrend",
+          "At support level (0.2% from EMA20)",
+          "No rebound yet"
+        ],
+        "volume_source_used": "mexc",
+        "entry_ready": false,
+        "entry_readiness_reasons": [
+          "rebound_not_confirmed"
+        ],
+        "setup_subtype": "pullback_to_ema",
+        "rebound_confirmed": false,
+        "retest_reclaimed": false,
+        "invalidation_anchor_price": 0.10398987483201567,
+        "invalidation_anchor_type": "support_level",
+        "invalidation_derivable": true,
+        "analysis": {
+          "trade_levels": {
+            "entry_zone": {
+              "center": 0.10403887668416184,
+              "lower": 0.10299848791732022,
+              "upper": 0.10507926545100346,
+              "tolerance_pct": 1.0
+            },
+            "invalidation": 0.10398987483201567,
+            "targets": [
+              0.104087878536308,
+              0.10413688038845417,
+              0.10418588224060034
+            ],
+            "atr_value": 0.0010591783118449332
+          }
+        },
+        "stop_price_initial": 0.10398987483201567,
+        "stop_source": "invalidation",
+        "risk_pct_to_stop": 0.04709955903784353,
+        "rr_to_target_1": 1.0,
+        "rr_to_target_2": 2.0,
+        "rr_to_target_3": 3.0,
+        "risk_acceptable": false,
+        "discovery": false,
+        "discovery_age_days": 511,
+        "discovery_source": "cmc_date_added",
+        "global_volume_24h_usd": 6209749.674707553,
+        "turnover_24h": 0.1823394867556405,
+        "mexc_share_24h": 0.27107955144412105,
+        "spread_pct": 0.38684719535783135,
+        "depth_bid_1pct_usd": 1026.662922,
+        "depth_ask_1pct_usd": 1579.720463,
+        "slippage_bps_5k": 122.203725,
+        "slippage_bps_20k": 173.822924,
+        "tradeability_class": "MARGINAL",
+        "execution_mode": "none",
+        "rank": 4
+      },
+      {
+        "symbol": "INITUSDT",
+        "price_usdt": 0.13934,
+        "coin_name": "Initia",
+        "market_cap": 30782735.1561337,
+        "quote_volume_24h": 86104.88656,
+        "proxy_liquidity_score": 70.967742,
+        "spread_bps": 6.455546,
+        "slippage_bps": 8841.978277,
+        "liquidity_grade": "D",
+        "liquidity_insufficient": false,
+        "score": 48.0,
+        "raw_score": 60.0,
+        "penalty_multiplier": 0.8,
+        "components": {
+          "trend": 100.0,
+          "pullback": 20.0,
+          "rebound": 60.0,
+          "volume": 7.03
+        },
+        "penalties": {
+          "low_liquidity": 0.8
+        },
+        "flags": [
+          "low_liquidity"
+        ],
+        "risk_flags": [],
+        "reasons": [
+          "Volume source used: mexc",
+          "Strong uptrend (32.1% above EMA50)",
+          "No clear pullback",
+          "Moderate rebound",
+          "⚠️ Low liquidity"
+        ],
+        "volume_source_used": "mexc",
+        "entry_ready": true,
+        "entry_readiness_reasons": [],
+        "setup_subtype": "pullback_to_ema",
+        "rebound_confirmed": true,
+        "retest_reclaimed": true,
+        "invalidation_anchor_price": 0.12416116624551665,
+        "invalidation_anchor_type": "support_level",
+        "invalidation_derivable": true,
+        "analysis": {
+          "trade_levels": {
+            "entry_zone": {
+              "center": 0.13820391642610658,
+              "lower": 0.1368218772618455,
+              "upper": 0.13958595559036766,
+              "tolerance_pct": 1.0
+            },
+            "invalidation": 0.12416116624551665,
+            "targets": [
+              0.1522466666066965,
+              0.16628941678728643,
+              0.18033216696787635
+            ],
+            "atr_value": 0.012251313205848447
+          }
+        },
+        "stop_price_initial": 0.12416116624551665,
+        "stop_source": "invalidation",
+        "risk_pct_to_stop": 10.160891632979268,
+        "rr_to_target_1": 1.0,
+        "rr_to_target_2": 2.0,
+        "rr_to_target_3": 3.0,
+        "risk_acceptable": true,
+        "discovery": false,
+        "discovery_age_days": 602,
+        "discovery_source": "cmc_date_added",
+        "global_volume_24h_usd": 35185159.05837075,
+        "turnover_24h": 1.1430160081587106,
+        "mexc_share_24h": 0.0024471933299251396,
+        "spread_pct": 0.06455546390274126,
+        "depth_bid_1pct_usd": 1367.0797458,
+        "depth_ask_1pct_usd": 640.0851326,
+        "slippage_bps_5k": 1850.280449,
+        "slippage_bps_20k": 8841.978277,
+        "tradeability_class": "MARGINAL",
+        "execution_mode": "none",
+        "rank": 5
+      },
+      {
+        "symbol": "STRKUSDT",
+        "price_usdt": 0.04423,
+        "coin_name": "Starknet",
+        "market_cap": 349409652.57699215,
+        "quote_volume_24h": 2497981.74673,
+        "proxy_liquidity_score": 92.668622,
+        "spread_bps": 11.293055,
+        "slippage_bps": null,
+        "liquidity_grade": "D",
+        "liquidity_insufficient": true,
+        "score": 45.6,
+        "raw_score": 45.6,
+        "penalty_multiplier": 1.0,
+        "components": {
+          "trend": 80.0,
+          "pullback": 20.0,
+          "rebound": 28.0,
+          "volume": 37.34
+        },
+        "penalties": {},
+        "flags": [],
+        "risk_flags": [],
+        "reasons": [
+          "Volume source used: mexc",
+          "Strong uptrend (7.4% above EMA50)",
+          "No clear pullback",
+          "No rebound yet",
+          "Moderate volume (1.7x)"
+        ],
+        "volume_source_used": "mexc",
+        "entry_ready": false,
+        "entry_readiness_reasons": [
+          "rebound_not_confirmed"
+        ],
+        "setup_subtype": "pullback_to_ema",
+        "rebound_confirmed": false,
+        "retest_reclaimed": false,
+        "invalidation_anchor_price": 0.04484618685253106,
+        "invalidation_anchor_type": "support_level",
+        "invalidation_derivable": true,
+        "analysis": {
+          "trade_levels": {
+            "entry_zone": {
+              "center": 0.0464670362340016,
+              "lower": 0.04600236587166158,
+              "upper": 0.04693170659634162,
+              "tolerance_pct": 1.0
+            },
+            "invalidation": 0.04484618685253106,
+            "targets": [
+              0.048087885615472135,
+              0.04970873499694267,
+              0.05132958437841321
+            ],
+            "atr_value": 0.0049210829578933525
+          }
+        },
+        "stop_price_initial": 0.04484618685253106,
+        "stop_source": "invalidation",
+        "risk_pct_to_stop": 3.488170352221652,
+        "rr_to_target_1": 1.0,
+        "rr_to_target_2": 2.0,
+        "rr_to_target_3": 3.0,
+        "risk_acceptable": false,
+        "discovery": false,
+        "discovery_age_days": 1024,
+        "discovery_source": "cmc_date_added",
+        "global_volume_24h_usd": 187024081.37118992,
+        "turnover_24h": 0.5352573404650843,
+        "mexc_share_24h": 0.013356471147542825,
+        "spread_pct": 0.11293054771315965,
+        "depth_bid_1pct_usd": 1510.2078457,
+        "depth_ask_1pct_usd": 2109.831467,
+        "slippage_bps_5k": 391.661226,
+        "slippage_bps_20k": null,
+        "tradeability_class": "MARGINAL",
+        "execution_mode": "none",
+        "rank": 6
+      },
+      {
+        "symbol": "SOMIUSDT",
+        "price_usdt": 0.13688,
+        "coin_name": "Somnia",
+        "market_cap": 39350761.223357104,
+        "quote_volume_24h": 204863.56599,
+        "proxy_liquidity_score": 80.351906,
+        "spread_bps": 15.350316,
+        "slippage_bps": 36.550929,
+        "liquidity_grade": "B",
+        "liquidity_insufficient": false,
+        "score": 44.8,
+        "raw_score": 56.0,
+        "penalty_multiplier": 0.8,
+        "components": {
+          "trend": 90.0,
+          "pullback": 20.0,
+          "rebound": 60.0,
+          "volume": 80.0
+        },
+        "penalties": {
+          "low_liquidity": 0.8
+        },
+        "flags": [
+          "low_liquidity"
+        ],
+        "risk_flags": [],
+        "reasons": [
+          "Volume source used: mexc",
+          "Strong uptrend (10.3% above EMA50)",
+          "No clear pullback",
+          "Moderate rebound",
+          "Strong volume (2.2x)",
+          "⚠️ Low liquidity"
+        ],
+        "volume_source_used": "mexc",
+        "entry_ready": true,
+        "entry_readiness_reasons": [],
+        "setup_subtype": "pullback_to_ema",
+        "rebound_confirmed": true,
+        "retest_reclaimed": true,
+        "invalidation_anchor_price": 0.13607455360437226,
+        "invalidation_anchor_type": "support_level",
+        "invalidation_derivable": true,
+        "analysis": {
+          "trade_levels": {
+            "entry_zone": {
+              "center": 0.14662012373184963,
+              "lower": 0.14515392249453113,
+              "upper": 0.14808632496916813,
+              "tolerance_pct": 1.0
+            },
+            "invalidation": 0.13607455360437226,
+            "targets": [
+              0.157165693859327,
+              0.16771126398680436,
+              0.17825683411428173
+            ],
+            "atr_value": 0.00919810303022551
+          }
+        },
+        "stop_price_initial": 0.13607455360437226,
+        "stop_source": "invalidation",
+        "risk_pct_to_stop": 7.192443887691659,
+        "rr_to_target_1": 1.0,
+        "rr_to_target_2": 2.0,
+        "rr_to_target_3": 3.0,
+        "risk_acceptable": true,
+        "discovery": false,
+        "discovery_age_days": 490,
+        "discovery_source": "cmc_date_added",
+        "global_volume_24h_usd": 15411499.145591019,
+        "turnover_24h": 0.3916442443924908,
+        "mexc_share_24h": 0.013292903179286627,
+        "spread_pct": 0.1535031614341696,
+        "depth_bid_1pct_usd": 38740.7386506,
+        "depth_ask_1pct_usd": 46897.6768156,
+        "slippage_bps_5k": 14.61419,
+        "slippage_bps_20k": 36.550929,
+        "tradeability_class": "MARGINAL",
+        "execution_mode": "none",
+        "rank": 7
+      },
+      {
+        "symbol": "ALLOUSDT",
+        "price_usdt": 0.12854,
+        "coin_name": "Allora",
+        "market_cap": 25723208.036633503,
+        "quote_volume_24h": 166387.36607,
+        "proxy_liquidity_score": 78.592375,
+        "spread_bps": 6.999806,
+        "slippage_bps": 36.43598,
+        "liquidity_grade": "B",
+        "liquidity_insufficient": false,
+        "score": 41.6,
+        "raw_score": 52.0,
+        "penalty_multiplier": 0.8,
+        "components": {
+          "trend": 80.0,
+          "pullback": 20.0,
+          "rebound": 60.0,
+          "volume": 100.0
+        },
+        "penalties": {
+          "low_liquidity": 0.8
+        },
+        "flags": [
+          "low_liquidity"
+        ],
+        "risk_flags": [],
+        "reasons": [
+          "Volume source used: mexc",
+          "Strong uptrend (7.0% above EMA50)",
+          "No clear pullback",
+          "Moderate rebound",
+          "Strong volume (3.1x)",
+          "⚠️ Low liquidity"
+        ],
+        "volume_source_used": "mexc",
+        "entry_ready": true,
+        "entry_readiness_reasons": [],
+        "setup_subtype": "pullback_to_ema",
+        "rebound_confirmed": true,
+        "retest_reclaimed": true,
+        "invalidation_anchor_price": 0.11636811947506871,
+        "invalidation_anchor_type": "support_level",
+        "invalidation_derivable": true,
+        "analysis": {
+          "trade_levels": {
+            "entry_zone": {
+              "center": 0.12442708329457491,
+              "lower": 0.12318281246162917,
+              "upper": 0.12567135412752067,
+              "tolerance_pct": 1.0
+            },
+            "invalidation": 0.11636811947506871,
+            "targets": [
+              0.13248604711408113,
+              0.14054501093358732,
+              0.1486039747530935
+            ],
+            "atr_value": 0.010727518173687592
+          }
+        },
+        "stop_price_initial": 0.11636811947506871,
+        "stop_source": "invalidation",
+        "risk_pct_to_stop": 6.476856650595117,
+        "rr_to_target_1": 1.0000000000000018,
+        "rr_to_target_2": 2.0,
+        "rr_to_target_3": 2.9999999999999982,
+        "risk_acceptable": true,
+        "discovery": false,
+        "discovery_age_days": 395,
+        "discovery_source": "cmc_date_added",
+        "global_volume_24h_usd": 104337288.1611069,
+        "turnover_24h": 4.056153805253053,
+        "mexc_share_24h": 0.001594706638465452,
+        "spread_pct": 0.06999805560957165,
+        "depth_bid_1pct_usd": 67215.3720085,
+        "depth_ask_1pct_usd": 38187.4863614,
+        "slippage_bps_5k": 13.704095,
+        "slippage_bps_20k": 36.43598,
+        "tradeability_class": "MARGINAL",
+        "execution_mode": "none",
+        "rank": 8
+      },
+      {
+        "symbol": "SPCXXUSDT",
+        "price_usdt": 138.35,
+        "coin_name": "SpaceX tokenized stock (xStock)",
+        "market_cap": 82250984.20630099,
+        "quote_volume_24h": 60393.84,
+        "proxy_liquidity_score": 50.146628,
+        "spread_bps": 21.702959,
+        "slippage_bps": 1108.590767,
+        "liquidity_grade": "D",
+        "liquidity_insufficient": false,
+        "score": 37.23,
+        "raw_score": 46.538758,
+        "penalty_multiplier": 0.8,
+        "components": {
+          "trend": 20.0,
+          "pullback": 80.0,
+          "rebound": 32.69,
+          "volume": 14.47
+        },
+        "penalties": {
+          "low_liquidity": 0.8
+        },
+        "flags": [
+          "low_liquidity"
+        ],
+        "risk_flags": [],
+        "reasons": [
+          "Volume source used: mexc",
+          "Weak/no uptrend",
+          "At support level (3.3% from EMA20)",
+          "Moderate rebound",
+          "⚠️ Low liquidity"
+        ],
+        "volume_source_used": "mexc",
+        "entry_ready": true,
+        "entry_readiness_reasons": [],
+        "setup_subtype": "pullback_to_ema",
+        "rebound_confirmed": true,
+        "retest_reclaimed": true,
+        "invalidation_anchor_price": 134.31112965059782,
+        "invalidation_anchor_type": "support_level",
+        "invalidation_derivable": true,
+        "analysis": {
+          "trade_levels": {
+            "entry_zone": {
+              "center": 135.3492306190402,
+              "lower": 133.99573831284982,
+              "upper": 136.7027229252306,
+              "tolerance_pct": 1.0
+            },
+            "invalidation": 134.31112965059782,
+            "targets": [
+              136.3873315874826,
+              137.425432555925,
+              138.4635335243674
+            ],
+            "atr_value": 3.1524062027785327
+          }
+        },
+        "stop_price_initial": 134.31112965059782,
+        "stop_source": "invalidation",
+        "risk_pct_to_stop": 0.766979585842107,
+        "rr_to_target_1": 1.0,
+        "rr_to_target_2": 2.0,
+        "rr_to_target_3": 3.0,
+        "risk_acceptable": false,
+        "discovery": false,
+        "discovery_age_days": 185,
+        "discovery_source": "cmc_date_added",
+        "global_volume_24h_usd": 12439421.902788503,
+        "turnover_24h": 0.15123736235894863,
+        "mexc_share_24h": 0.004855035906971023,
+        "spread_pct": 0.2170295883672017,
+        "depth_bid_1pct_usd": 14668.67305,
+        "depth_ask_1pct_usd": 8873.93748,
+        "slippage_bps_5k": 34.745074,
+        "slippage_bps_20k": 1108.590767,
+        "tradeability_class": "MARGINAL",
+        "execution_mode": "none",
+        "rank": 9
+      },
+      {
+        "symbol": "ELSAUSDT",
+        "price_usdt": 0.10509,
+        "coin_name": "HeyElsa",
+        "market_cap": 26828188.58172493,
+        "quote_volume_24h": 64214.33097,
+        "proxy_liquidity_score": 58.357771,
+        "spread_bps": 0.951611,
+        "slippage_bps": 1093.491572,
+        "liquidity_grade": "D",
+        "liquidity_insufficient": false,
+        "score": 35.2,
+        "raw_score": 44.0,
+        "penalty_multiplier": 0.8,
+        "components": {
+          "trend": 60.0,
+          "pullback": 20.0,
+          "rebound": 60.0,
+          "volume": 0.0
+        },
+        "penalties": {
+          "low_liquidity": 0.8
+        },
+        "flags": [
+          "low_liquidity"
+        ],
+        "risk_flags": [],
+        "reasons": [
+          "Volume source used: mexc",
+          "Moderate uptrend (33.9% above EMA50)",
+          "No clear pullback",
+          "Moderate rebound",
+          "⚠️ Low liquidity"
+        ],
+        "volume_source_used": "mexc",
+        "entry_ready": true,
+        "entry_readiness_reasons": [],
+        "setup_subtype": "pullback_to_ema",
+        "rebound_confirmed": true,
+        "retest_reclaimed": true,
+        "invalidation_anchor_price": 0.0991290800473724,
+        "invalidation_anchor_type": "support_level",
+        "invalidation_derivable": true,
+        "analysis": {
+          "trade_levels": {
+            "entry_zone": {
+              "center": 0.10306851833927676,
+              "lower": 0.102037833155884,
+              "upper": 0.10409920352266952,
+              "tolerance_pct": 1.0
+            },
+            "invalidation": 0.0991290800473724,
+            "targets": [
+              0.10700795663118111,
+              0.11094739492308546,
+              0.11488683321498981
+            ],
+            "atr_value": 0.00567640681046258
+          }
+        },
+        "stop_price_initial": 0.0991290800473724,
+        "stop_source": "invalidation",
+        "risk_pct_to_stop": 3.8221547717768374,
+        "rr_to_target_1": 1.0,
+        "rr_to_target_2": 2.0,
+        "rr_to_target_3": 3.0,
+        "risk_acceptable": false,
+        "discovery": false,
+        "discovery_age_days": 325,
+        "discovery_source": "cmc_date_added",
+        "global_volume_24h_usd": 17879930.78372182,
+        "turnover_24h": 0.6664606046455717,
+        "mexc_share_24h": 0.003591419438181594,
+        "spread_pct": 0.009516106009417255,
+        "depth_bid_1pct_usd": 1466.3473159,
+        "depth_ask_1pct_usd": 1366.3071558,
+        "slippage_bps_5k": 125.765927,
+        "slippage_bps_20k": 1093.491572,
+        "tradeability_class": "MARGINAL",
+        "execution_mode": "none",
+        "rank": 10
+      }
+    ],
+    "global_top20": [
+      {
+        "symbol": "FIGHTUSDT",
+        "price_usdt": 0.031243,
+        "coin_name": "FIGHT",
+        "market_cap": 94627063.86791502,
+        "quote_volume_24h": 693863.056207,
+        "proxy_liquidity_score": 87.683284,
+        "spread_bps": 25.339599,
+        "slippage_bps": 1825.047615,
+        "liquidity_grade": "D",
+        "liquidity_insufficient": false,
+        "score": 64.73,
+        "raw_score": 64.731734,
+        "penalty_multiplier": 1.0,
+        "components": {
+          "trend": 100.0,
+          "pullback": 20.0,
+          "rebound": 83.66,
+          "volume": 100.0
+        },
+        "penalties": {},
+        "flags": [],
+        "risk_flags": [],
+        "reasons": [
+          "Volume source used: mexc",
+          "Strong uptrend (172.6% above EMA50)",
+          "No clear pullback",
+          "Strong rebound (37.8% in 3d)",
+          "Strong volume (2.9x)"
+        ],
+        "volume_source_used": "mexc",
+        "entry_ready": true,
+        "entry_readiness_reasons": [],
+        "setup_subtype": "pullback_to_ema",
+        "rebound_confirmed": true,
+        "retest_reclaimed": true,
+        "invalidation_anchor_price": 0.022549313875723717,
+        "invalidation_anchor_type": "support_level",
+        "invalidation_derivable": true,
+        "analysis": {
+          "trade_levels": {
+            "entry_zone": {
+              "center": 0.026169278178828876,
+              "lower": 0.025907585397040588,
+              "upper": 0.026430970960617164,
+              "tolerance_pct": 1.0
+            },
+            "invalidation": 0.022549313875723717,
+            "targets": [
+              0.029789242481934035,
+              0.0334092067850392,
+              0.03702917108814435
+            ],
+            "atr_value": 0.0029367296740986097
+          }
+        },
+        "stop_price_initial": 0.022549313875723717,
+        "stop_source": "invalidation",
+        "risk_pct_to_stop": 13.83287792031549,
+        "rr_to_target_1": 1.0,
+        "rr_to_target_2": 2.000000000000001,
+        "rr_to_target_3": 3.0,
+        "risk_acceptable": false,
+        "discovery": false,
+        "discovery_age_days": 387,
+        "discovery_source": "cmc_date_added",
+        "setup_score": 64.73,
+        "best_setup_type": "pullback",
+        "best_setup_score": 64.73,
+        "setup_weight": 0.9,
+        "global_score": 58.257,
+        "confluence": 2,
+        "valid_setups": [
+          "pullback",
+          "reversal"
+        ],
+        "rank": 1,
+        "global_volume_24h_usd": 35217013.14497206,
+        "turnover_24h": 0.3721663941103536,
+        "mexc_share_24h": 0.01970249587466968,
+        "spread_pct": 0.2533959873622735,
+        "depth_bid_1pct_usd": 1251.75825904,
+        "depth_ask_1pct_usd": 385.47764352,
+        "slippage_bps_5k": 140.238795,
+        "slippage_bps_20k": 1825.047615,
+        "tradeability_class": "MARGINAL",
+        "execution_mode": "none",
+        "btc_regime_state": "RISK_OFF",
+        "decision": "NO_TRADE",
+        "decision_reasons": [
+          "tradeability_marginal",
+          "risk_reward_unattractive"
+        ]
+      },
+      {
+        "symbol": "VRUSDT",
+        "price_usdt": 0.001718,
+        "coin_name": "Victoria VR",
+        "market_cap": 28838479.488890752,
+        "quote_volume_24h": 425088.128805,
+        "proxy_liquidity_score": 85.923754,
+        "spread_bps": 5.819028,
+        "slippage_bps": 16976.35768,
+        "liquidity_grade": "D",
+        "liquidity_insufficient": false,
+        "score": 56.34,
+        "raw_score": 70.424038,
+        "penalty_multiplier": 0.8,
+        "components": {
+          "trend": 60.0,
+          "pullback": 100.0,
+          "rebound": 32.12,
+          "volume": 0.0
+        },
+        "penalties": {
+          "low_liquidity": 0.8
+        },
+        "flags": [
+          "low_liquidity"
+        ],
+        "risk_flags": [],
+        "reasons": [
+          "Volume source used: mexc",
+          "Moderate uptrend (2.4% above EMA50)",
+          "At support level (0.2% from EMA20)",
+          "Moderate rebound",
+          "⚠️ Low liquidity"
+        ],
+        "volume_source_used": "mexc",
+        "entry_ready": true,
+        "entry_readiness_reasons": [],
+        "setup_subtype": "pullback_to_ema",
+        "rebound_confirmed": true,
+        "retest_reclaimed": true,
+        "invalidation_anchor_price": 0.0016690819021620313,
+        "invalidation_anchor_type": "support_level",
+        "invalidation_derivable": true,
+        "analysis": {
+          "trade_levels": {
+            "entry_zone": {
+              "center": 0.0016750766775671588,
+              "lower": 0.0016583259107914871,
+              "upper": 0.0016918274443428305,
+              "tolerance_pct": 1.0
+            },
+            "invalidation": 0.0016690819021620313,
+            "targets": [
+              0.0016810714529722863,
+              0.0016870662283774139,
+              0.0016930610037825414
+            ],
+            "atr_value": 3.8313598608251994e-05
+          }
+        },
+        "stop_price_initial": 0.0016690819021620313,
+        "stop_source": "invalidation",
+        "risk_pct_to_stop": 0.3578806561759427,
+        "rr_to_target_1": 1.0,
+        "rr_to_target_2": 2.0,
+        "rr_to_target_3": 3.0,
+        "risk_acceptable": false,
+        "discovery": false,
+        "discovery_age_days": 1847,
+        "discovery_source": "cmc_date_added",
+        "setup_score": 56.34,
+        "best_setup_type": "pullback",
+        "best_setup_score": 56.34,
+        "setup_weight": 0.9,
+        "global_score": 50.706,
+        "confluence": 2,
+        "valid_setups": [
+          "pullback",
+          "reversal"
+        ],
+        "rank": 2,
+        "global_volume_24h_usd": 1196434.8234225598,
+        "turnover_24h": 0.04148744471370115,
+        "mexc_share_24h": 0.3552956838793602,
+        "spread_pct": 0.058190282222876505,
+        "depth_bid_1pct_usd": 2041.8188538,
+        "depth_ask_1pct_usd": 3719.08886655,
+        "slippage_bps_5k": 463.836193,
+        "slippage_bps_20k": 16976.35768,
+        "tradeability_class": "MARGINAL",
+        "execution_mode": "none",
+        "btc_regime_state": "RISK_OFF",
+        "decision": "NO_TRADE",
+        "decision_reasons": [
+          "tradeability_marginal",
+          "risk_reward_unattractive"
+        ]
+      },
+      {
+        "symbol": "ALGOUSDT",
+        "price_usdt": 0.09893,
+        "coin_name": "Algorand",
+        "market_cap": 899133126.6890715,
+        "quote_volume_24h": 112599.22737,
+        "proxy_liquidity_score": 74.486804,
+        "spread_bps": 30.447579,
+        "slippage_bps": 96.613853,
+        "liquidity_grade": "C",
+        "liquidity_insufficient": false,
+        "score": 54.4,
+        "raw_score": 68.0,
+        "penalty_multiplier": 0.8,
+        "components": {
+          "trend": 60.0,
+          "pullback": 100.0,
+          "rebound": 20.0,
+          "volume": 0.0
+        },
+        "penalties": {
+          "low_liquidity": 0.8
+        },
+        "flags": [
+          "low_liquidity"
+        ],
+        "risk_flags": [],
+        "reasons": [
+          "Volume source used: mexc",
+          "Moderate uptrend (1.1% above EMA50)",
+          "At support level (0.1% from EMA20)",
+          "No rebound yet",
+          "⚠️ Low liquidity"
+        ],
+        "volume_source_used": "mexc",
+        "entry_ready": false,
+        "entry_readiness_reasons": [
+          "rebound_not_confirmed"
+        ],
+        "setup_subtype": "pullback_to_ema",
+        "rebound_confirmed": false,
+        "retest_reclaimed": false,
+        "invalidation_anchor_price": 0.10001600638898393,
+        "invalidation_anchor_type": "support_level",
+        "invalidation_derivable": true,
+        "analysis": {
+          "trade_levels": {
+            "entry_zone": {
+              "center": 0.09935013690560929,
+              "lower": 0.09835663553655319,
+              "upper": 0.10034363827466539,
+              "tolerance_pct": 1.0
+            },
+            "invalidation": 0.10001600638898393,
+            "targets": [
+              0.10970868223530271,
+              0.12006722756499613,
+              0.13042577289468954
+            ],
+            "atr_value": 0.00517927266484671
+          }
+        },
+        "stop_price_initial": 0.08899159157591587,
+        "stop_source": "atr_fallback",
+        "risk_pct_to_stop": 10.426302018622161,
+        "rr_to_target_1": 1.0,
+        "rr_to_target_2": 2.0,
+        "rr_to_target_3": 2.9999999999999987,
+        "risk_acceptable": true,
+        "discovery": false,
+        "discovery_age_days": 2730,
+        "discovery_source": "cmc_date_added",
+        "setup_score": 54.4,
+        "best_setup_type": "pullback",
+        "best_setup_score": 54.4,
+        "setup_weight": 0.9,
+        "global_score": 48.96,
+        "confluence": 2,
+        "valid_setups": [
+          "pullback",
+          "reversal"
+        ],
+        "rank": 3,
+        "global_volume_24h_usd": 101502841.60767259,
+        "turnover_24h": 0.11288966961037483,
+        "mexc_share_24h": 0.0011093209370947172,
+        "spread_pct": 0.30447579417437187,
+        "depth_bid_1pct_usd": 1583.6865125,
+        "depth_ask_1pct_usd": 50358.0944447,
+        "slippage_bps_5k": 91.117883,
+        "slippage_bps_20k": 96.613853,
+        "tradeability_class": "MARGINAL",
+        "execution_mode": "none",
+        "btc_regime_state": "RISK_OFF",
+        "decision": "WAIT",
+        "decision_reasons": [
+          "tradeability_marginal",
+          "entry_not_confirmed",
+          "rebound_not_confirmed"
+        ]
+      },
+      {
+        "symbol": "SOMIUSDT",
+        "price_usdt": 0.13688,
+        "coin_name": "Somnia",
+        "market_cap": 39350761.223357104,
+        "quote_volume_24h": 204863.56599,
+        "proxy_liquidity_score": 80.351906,
+        "spread_bps": 15.350316,
+        "slippage_bps": 36.550929,
+        "liquidity_grade": "B",
+        "liquidity_insufficient": false,
+        "score": 57.91,
+        "raw_score": 72.385427,
+        "penalty_multiplier": 0.8,
+        "components": {
+          "drawdown": 0.0,
+          "base": 59.74,
+          "reclaim": 100.0,
+          "volume": 48.21
+        },
+        "penalties": {
+          "low_liquidity": 0.8
+        },
+        "flags": [
+          "low_liquidity"
+        ],
+        "risk_flags": [],
+        "reasons": [
+          "Volume source used: mexc",
+          "Reclaimed EMAs (10.3% above EMA50)",
+          "Moderate volume (2.2x)",
+          "⚠️ Low liquidity"
+        ],
+        "volume_source_used": "mexc",
+        "entry_ready": true,
+        "entry_readiness_reasons": [],
+        "setup_subtype": "reversal_base_reclaim",
+        "rebound_confirmed": true,
+        "retest_reclaimed": true,
+        "invalidation_anchor_price": 0.10668,
+        "invalidation_anchor_type": "base_low",
+        "invalidation_derivable": true,
+        "analysis": {
+          "trade_levels": {
+            "entry_trigger": 0.13161859883939714,
+            "invalidation": 0.10668,
+            "targets": [
+              0.15655719767879428,
+              0.18149579651819142,
+              0.20643439535758856
+            ],
+            "atr_value": 0.015047079758857204
+          }
+        },
+        "stop_price_initial": 0.10668,
+        "stop_source": "invalidation",
+        "risk_pct_to_stop": 18.947625228731972,
+        "rr_to_target_1": 1.0,
+        "rr_to_target_2": 2.0,
+        "rr_to_target_3": 3.0,
+        "risk_acceptable": true,
+        "discovery": false,
+        "discovery_age_days": 490,
+        "discovery_source": "cmc_date_added",
+        "setup_score": 57.91,
+        "best_setup_type": "reversal",
+        "best_setup_score": 57.91,
+        "setup_weight": 0.8,
+        "global_score": 46.328,
+        "confluence": 2,
+        "valid_setups": [
+          "pullback",
+          "reversal"
+        ],
+        "reclaim_confirmed": true,
+        "rank": 4,
+        "global_volume_24h_usd": 15411499.145591019,
+        "turnover_24h": 0.3916442443924908,
+        "mexc_share_24h": 0.013292903179286627,
+        "spread_pct": 0.1535031614341696,
+        "depth_bid_1pct_usd": 38740.7386506,
+        "depth_ask_1pct_usd": 46897.6768156,
+        "slippage_bps_5k": 14.61419,
+        "slippage_bps_20k": 36.550929,
+        "tradeability_class": "MARGINAL",
+        "execution_mode": "none",
+        "btc_regime_state": "RISK_OFF",
+        "decision": "WAIT",
+        "decision_reasons": [
+          "tradeability_marginal"
+        ]
+      },
+      {
+        "symbol": "ALLOUSDT",
+        "price_usdt": 0.12854,
+        "coin_name": "Allora",
+        "market_cap": 25723208.036633503,
+        "quote_volume_24h": 166387.36607,
+        "proxy_liquidity_score": 78.592375,
+        "spread_bps": 6.999806,
+        "slippage_bps": 36.43598,
+        "liquidity_grade": "B",
+        "liquidity_insufficient": false,
+        "score": 56.0,
+        "raw_score": 70.0,
+        "penalty_multiplier": 0.8,
+        "components": {
+          "drawdown": 91.31,
+          "base": 0.0,
+          "reclaim": 100.0,
+          "volume": 100.0
+        },
+        "penalties": {
+          "low_liquidity": 0.8
+        },
+        "flags": [
+          "low_liquidity"
+        ],
+        "risk_flags": [],
+        "reasons": [
+          "Volume source used: mexc",
+          "Strong drawdown setup (48.3% from ATH)",
+          "No base detected (still declining)",
+          "Reclaimed EMAs (7.0% above EMA50)",
+          "Strong volume (3.1x average)",
+          "⚠️ Low liquidity"
+        ],
+        "volume_source_used": "mexc",
+        "entry_ready": true,
+        "entry_readiness_reasons": [],
+        "setup_subtype": "reversal_base_reclaim",
+        "rebound_confirmed": true,
+        "retest_reclaimed": true,
+        "invalidation_anchor_price": 0.10704,
+        "invalidation_anchor_type": "base_low",
+        "invalidation_derivable": true,
+        "analysis": {
+          "trade_levels": {
+            "entry_trigger": 0.12088731122208657,
+            "invalidation": 0.10704,
+            "targets": [
+              0.13473462244417314,
+              0.1485819336662597,
+              0.16242924488834629
+            ],
+            "atr_value": 0.01820160972398721
+          }
+        },
+        "stop_price_initial": 0.10704,
+        "stop_source": "invalidation",
+        "risk_pct_to_stop": 11.454726788196291,
+        "rr_to_target_1": 1.0,
+        "rr_to_target_2": 2.0,
+        "rr_to_target_3": 3.0,
+        "risk_acceptable": true,
+        "discovery": false,
+        "discovery_age_days": 395,
+        "discovery_source": "cmc_date_added",
+        "setup_score": 56.0,
+        "best_setup_type": "reversal",
+        "best_setup_score": 56.0,
+        "setup_weight": 0.8,
+        "global_score": 44.8,
+        "confluence": 2,
+        "valid_setups": [
+          "pullback",
+          "reversal"
+        ],
+        "reclaim_confirmed": true,
+        "rank": 5,
+        "global_volume_24h_usd": 104337288.1611069,
+        "turnover_24h": 4.056153805253053,
+        "mexc_share_24h": 0.001594706638465452,
+        "spread_pct": 0.06999805560957165,
+        "depth_bid_1pct_usd": 67215.3720085,
+        "depth_ask_1pct_usd": 38187.4863614,
+        "slippage_bps_5k": 13.704095,
+        "slippage_bps_20k": 36.43598,
+        "tradeability_class": "MARGINAL",
+        "execution_mode": "none",
+        "btc_regime_state": "RISK_OFF",
+        "decision": "WAIT",
+        "decision_reasons": [
+          "tradeability_marginal"
+        ]
+      },
+      {
+        "symbol": "MBGUSDT",
+        "price_usdt": 0.1034,
+        "coin_name": "MultiBank Group",
+        "market_cap": 34055978.68677483,
+        "quote_volume_24h": 1683336.1564,
+        "proxy_liquidity_score": 91.495601,
+        "spread_bps": 38.68472,
+        "slippage_bps": 173.822924,
+        "liquidity_grade": "D",
+        "liquidity_insufficient": false,
+        "score": 49.6,
+        "raw_score": 49.6,
+        "penalty_multiplier": 1.0,
+        "components": {
+          "trend": 20.0,
+          "pullback": 100.0,
+          "rebound": 8.0,
+          "volume": 23.49
+        },
+        "penalties": {},
+        "flags": [],
+        "risk_flags": [],
+        "reasons": [
+          "Volume source used: mexc",
+          "Weak/no uptrend",
+          "At support level (0.2% from EMA20)",
+          "No rebound yet"
+        ],
+        "volume_source_used": "mexc",
+        "entry_ready": false,
+        "entry_readiness_reasons": [
+          "rebound_not_confirmed"
+        ],
+        "setup_subtype": "pullback_to_ema",
+        "rebound_confirmed": false,
+        "retest_reclaimed": false,
+        "invalidation_anchor_price": 0.10398987483201567,
+        "invalidation_anchor_type": "support_level",
+        "invalidation_derivable": true,
+        "analysis": {
+          "trade_levels": {
+            "entry_zone": {
+              "center": 0.10403887668416184,
+              "lower": 0.10299848791732022,
+              "upper": 0.10507926545100346,
+              "tolerance_pct": 1.0
+            },
+            "invalidation": 0.10398987483201567,
+            "targets": [
+              0.104087878536308,
+              0.10413688038845417,
+              0.10418588224060034
+            ],
+            "atr_value": 0.0010591783118449332
+          }
+        },
+        "stop_price_initial": 0.10398987483201567,
+        "stop_source": "invalidation",
+        "risk_pct_to_stop": 0.04709955903784353,
+        "rr_to_target_1": 1.0,
+        "rr_to_target_2": 2.0,
+        "rr_to_target_3": 3.0,
+        "risk_acceptable": false,
+        "discovery": false,
+        "discovery_age_days": 511,
+        "discovery_source": "cmc_date_added",
+        "setup_score": 49.6,
+        "best_setup_type": "pullback",
+        "best_setup_score": 49.6,
+        "setup_weight": 0.9,
+        "global_score": 44.64,
+        "confluence": 2,
+        "valid_setups": [
+          "pullback",
+          "reversal"
+        ],
+        "rank": 6,
+        "global_volume_24h_usd": 6209749.674707553,
+        "turnover_24h": 0.1823394867556405,
+        "mexc_share_24h": 0.27107955144412105,
+        "spread_pct": 0.38684719535783135,
+        "depth_bid_1pct_usd": 1026.662922,
+        "depth_ask_1pct_usd": 1579.720463,
+        "slippage_bps_5k": 122.203725,
+        "slippage_bps_20k": 173.822924,
+        "tradeability_class": "MARGINAL",
+        "execution_mode": "none",
+        "btc_regime_state": "RISK_OFF",
+        "decision": "NO_TRADE",
+        "decision_reasons": [
+          "tradeability_marginal",
+          "risk_reward_unattractive",
+          "entry_not_confirmed",
+          "rebound_not_confirmed"
+        ]
+      },
+      {
+        "symbol": "INITUSDT",
+        "price_usdt": 0.13934,
+        "coin_name": "Initia",
+        "market_cap": 30782735.1561337,
+        "quote_volume_24h": 86104.88656,
+        "proxy_liquidity_score": 70.967742,
+        "spread_bps": 6.455546,
+        "slippage_bps": 8841.978277,
+        "liquidity_grade": "D",
+        "liquidity_insufficient": false,
+        "score": 48.0,
+        "raw_score": 60.0,
+        "penalty_multiplier": 0.8,
+        "components": {
+          "trend": 100.0,
+          "pullback": 20.0,
+          "rebound": 60.0,
+          "volume": 7.03
+        },
+        "penalties": {
+          "low_liquidity": 0.8
+        },
+        "flags": [
+          "low_liquidity"
+        ],
+        "risk_flags": [],
+        "reasons": [
+          "Volume source used: mexc",
+          "Strong uptrend (32.1% above EMA50)",
+          "No clear pullback",
+          "Moderate rebound",
+          "⚠️ Low liquidity"
+        ],
+        "volume_source_used": "mexc",
+        "entry_ready": true,
+        "entry_readiness_reasons": [],
+        "setup_subtype": "pullback_to_ema",
+        "rebound_confirmed": true,
+        "retest_reclaimed": true,
+        "invalidation_anchor_price": 0.12416116624551665,
+        "invalidation_anchor_type": "support_level",
+        "invalidation_derivable": true,
+        "analysis": {
+          "trade_levels": {
+            "entry_zone": {
+              "center": 0.13820391642610658,
+              "lower": 0.1368218772618455,
+              "upper": 0.13958595559036766,
+              "tolerance_pct": 1.0
+            },
+            "invalidation": 0.12416116624551665,
+            "targets": [
+              0.1522466666066965,
+              0.16628941678728643,
+              0.18033216696787635
+            ],
+            "atr_value": 0.012251313205848447
+          }
+        },
+        "stop_price_initial": 0.12416116624551665,
+        "stop_source": "invalidation",
+        "risk_pct_to_stop": 10.160891632979268,
+        "rr_to_target_1": 1.0,
+        "rr_to_target_2": 2.0,
+        "rr_to_target_3": 3.0,
+        "risk_acceptable": true,
+        "discovery": false,
+        "discovery_age_days": 602,
+        "discovery_source": "cmc_date_added",
+        "setup_score": 48.0,
+        "best_setup_type": "pullback",
+        "best_setup_score": 48.0,
+        "setup_weight": 0.9,
+        "global_score": 43.2,
+        "confluence": 2,
+        "valid_setups": [
+          "pullback",
+          "reversal"
+        ],
+        "rank": 7,
+        "global_volume_24h_usd": 35185159.05837075,
+        "turnover_24h": 1.1430160081587106,
+        "mexc_share_24h": 0.0024471933299251396,
+        "spread_pct": 0.06455546390274126,
+        "depth_bid_1pct_usd": 1367.0797458,
+        "depth_ask_1pct_usd": 640.0851326,
+        "slippage_bps_5k": 1850.280449,
+        "slippage_bps_20k": 8841.978277,
+        "tradeability_class": "MARGINAL",
+        "execution_mode": "none",
+        "btc_regime_state": "RISK_OFF",
+        "decision": "WAIT",
+        "decision_reasons": [
+          "tradeability_marginal"
+        ]
+      },
+      {
+        "symbol": "STRKUSDT",
+        "price_usdt": 0.04423,
+        "coin_name": "Starknet",
+        "market_cap": 349409652.57699215,
+        "quote_volume_24h": 2497981.74673,
+        "proxy_liquidity_score": 92.668622,
+        "spread_bps": 11.293055,
+        "slippage_bps": null,
+        "liquidity_grade": "D",
+        "liquidity_insufficient": true,
+        "score": 45.6,
+        "raw_score": 45.6,
+        "penalty_multiplier": 1.0,
+        "components": {
+          "trend": 80.0,
+          "pullback": 20.0,
+          "rebound": 28.0,
+          "volume": 37.34
+        },
+        "penalties": {},
+        "flags": [],
+        "risk_flags": [],
+        "reasons": [
+          "Volume source used: mexc",
+          "Strong uptrend (7.4% above EMA50)",
+          "No clear pullback",
+          "No rebound yet",
+          "Moderate volume (1.7x)"
+        ],
+        "volume_source_used": "mexc",
+        "entry_ready": false,
+        "entry_readiness_reasons": [
+          "rebound_not_confirmed"
+        ],
+        "setup_subtype": "pullback_to_ema",
+        "rebound_confirmed": false,
+        "retest_reclaimed": false,
+        "invalidation_anchor_price": 0.04484618685253106,
+        "invalidation_anchor_type": "support_level",
+        "invalidation_derivable": true,
+        "analysis": {
+          "trade_levels": {
+            "entry_zone": {
+              "center": 0.0464670362340016,
+              "lower": 0.04600236587166158,
+              "upper": 0.04693170659634162,
+              "tolerance_pct": 1.0
+            },
+            "invalidation": 0.04484618685253106,
+            "targets": [
+              0.048087885615472135,
+              0.04970873499694267,
+              0.05132958437841321
+            ],
+            "atr_value": 0.0049210829578933525
+          }
+        },
+        "stop_price_initial": 0.04484618685253106,
+        "stop_source": "invalidation",
+        "risk_pct_to_stop": 3.488170352221652,
+        "rr_to_target_1": 1.0,
+        "rr_to_target_2": 2.0,
+        "rr_to_target_3": 3.0,
+        "risk_acceptable": false,
+        "discovery": false,
+        "discovery_age_days": 1024,
+        "discovery_source": "cmc_date_added",
+        "setup_score": 45.6,
+        "best_setup_type": "pullback",
+        "best_setup_score": 45.6,
+        "setup_weight": 0.9,
+        "global_score": 41.04,
+        "confluence": 2,
+        "valid_setups": [
+          "pullback",
+          "reversal"
+        ],
+        "rank": 8,
+        "global_volume_24h_usd": 187024081.37118992,
+        "turnover_24h": 0.5352573404650843,
+        "mexc_share_24h": 0.013356471147542825,
+        "spread_pct": 0.11293054771315965,
+        "depth_bid_1pct_usd": 1510.2078457,
+        "depth_ask_1pct_usd": 2109.831467,
+        "slippage_bps_5k": 391.661226,
+        "slippage_bps_20k": null,
+        "tradeability_class": "MARGINAL",
+        "execution_mode": "none",
+        "btc_regime_state": "RISK_OFF",
+        "decision": "NO_TRADE",
+        "decision_reasons": [
+          "tradeability_marginal",
+          "risk_reward_unattractive",
+          "entry_not_confirmed",
+          "rebound_not_confirmed"
+        ]
+      },
+      {
+        "symbol": "MXUSDT",
+        "price_usdt": 1.4401,
+        "coin_name": "MX Token",
+        "market_cap": 132160655.8102118,
+        "quote_volume_24h": 829766.7629,
+        "proxy_liquidity_score": 88.269795,
+        "spread_bps": 0.694372,
+        "slippage_bps": 26.807158,
+        "liquidity_grade": "B",
+        "liquidity_insufficient": false,
+        "score": 51.08,
+        "raw_score": 51.082066,
+        "penalty_multiplier": 1.0,
+        "components": {
+          "drawdown": 0.0,
+          "base": 97.84,
+          "reclaim": 54.33,
+          "volume": 0.0
+        },
+        "penalties": {},
+        "flags": [],
+        "risk_flags": [],
+        "reasons": [
+          "Volume source used: mexc",
+          "Clean base formation detected",
+          "Partial reclaim in progress"
+        ],
+        "volume_source_used": "mexc",
+        "entry_ready": false,
+        "entry_readiness_reasons": [
+          "retest_not_reclaimed"
+        ],
+        "setup_subtype": "reversal_base_reclaim",
+        "rebound_confirmed": false,
+        "retest_reclaimed": false,
+        "invalidation_anchor_price": 1.4091,
+        "invalidation_anchor_type": "base_low",
+        "invalidation_derivable": true,
+        "analysis": {
+          "trade_levels": {
+            "entry_trigger": 1.4230308063255022,
+            "invalidation": 1.4091,
+            "targets": [
+              1.4369616126510043,
+              1.4508924189765064,
+              1.4648232253020086
+            ],
+            "atr_value": 0.01133210785222466
+          }
+        },
+        "stop_price_initial": 1.4091,
+        "stop_source": "invalidation",
+        "risk_pct_to_stop": 0.9789532498930054,
+        "rr_to_target_1": 1.0,
+        "rr_to_target_2": 2.0,
+        "rr_to_target_3": 3.0,
+        "risk_acceptable": false,
+        "discovery": false,
+        "discovery_age_days": 2634,
+        "discovery_source": "cmc_date_added",
+        "setup_score": 51.08,
+        "best_setup_type": "reversal",
+        "best_setup_score": 51.08,
+        "setup_weight": 0.8,
+        "global_score": 40.864,
+        "confluence": 2,
+        "valid_setups": [
+          "pullback",
+          "reversal"
+        ],
+        "reclaim_confirmed": false,
+        "rank": 9,
+        "global_volume_24h_usd": 4419269.671172169,
+        "turnover_24h": 0.03343861790091617,
+        "mexc_share_24h": 0.18776106113477167,
+        "spread_pct": 0.006943721140158246,
+        "depth_bid_1pct_usd": 31369.61802,
+        "depth_ask_1pct_usd": 33713.630278000004,
+        "slippage_bps_5k": 6.578662,
+        "slippage_bps_20k": 26.807158,
+        "tradeability_class": "MARGINAL",
+        "execution_mode": "none",
+        "btc_regime_state": "RISK_OFF",
+        "decision": "NO_TRADE",
+        "decision_reasons": [
+          "tradeability_marginal",
+          "risk_reward_unattractive",
+          "entry_not_confirmed",
+          "retest_not_reclaimed"
+        ]
+      },
+      {
+        "symbol": "VVVUSDT",
+        "price_usdt": 24.5113,
+        "coin_name": "Venice Token",
+        "market_cap": 1217867843.6846416,
+        "quote_volume_24h": 113118.562,
+        "proxy_liquidity_score": 74.780059,
+        "spread_bps": 15.099206,
+        "slippage_bps": 95.125163,
+        "liquidity_grade": "C",
+        "liquidity_insufficient": false,
+        "score": 44.53,
+        "raw_score": 55.665131,
+        "penalty_multiplier": 0.8,
+        "components": {
+          "drawdown": 0.0,
+          "base": 83.93,
+          "reclaim": 73.64,
+          "volume": 3.44
+        },
+        "penalties": {
+          "low_liquidity": 0.8
+        },
+        "flags": [
+          "low_liquidity"
+        ],
+        "risk_flags": [],
+        "reasons": [
+          "Volume source used: mexc",
+          "Clean base formation detected",
+          "Reclaimed EMAs (6.7% above EMA50)",
+          "⚠️ Low liquidity"
+        ],
+        "volume_source_used": "mexc",
+        "entry_ready": true,
+        "entry_readiness_reasons": [],
+        "setup_subtype": "reversal_base_reclaim",
+        "rebound_confirmed": true,
+        "retest_reclaimed": true,
+        "invalidation_anchor_price": 16.7713,
+        "invalidation_anchor_type": "base_low",
+        "invalidation_derivable": true,
+        "analysis": {
+          "trade_levels": {
+            "entry_trigger": 23.74511119096731,
+            "invalidation": 16.7713,
+            "targets": [
+              30.71892238193462,
+              37.69273357290193,
+              44.66654476386924
+            ],
+            "atr_value": 2.7246330184226606
+          }
+        },
+        "stop_price_initial": 16.7713,
+        "stop_source": "invalidation",
+        "risk_pct_to_stop": 29.36946108561565,
+        "rr_to_target_1": 1.0,
+        "rr_to_target_2": 1.9999999999999996,
+        "rr_to_target_3": 2.9999999999999996,
+        "risk_acceptable": false,
+        "discovery": false,
+        "discovery_age_days": 681,
+        "discovery_source": "cmc_date_added",
+        "setup_score": 44.53,
+        "best_setup_type": "reversal",
+        "best_setup_score": 44.53,
+        "setup_weight": 0.8,
+        "global_score": 35.624,
+        "confluence": 2,
+        "valid_setups": [
+          "pullback",
+          "reversal"
+        ],
+        "reclaim_confirmed": true,
+        "rank": 10,
+        "global_volume_24h_usd": 52500727.81457125,
+        "turnover_24h": 0.04310872323858314,
+        "mexc_share_24h": 0.002154609406550068,
+        "spread_pct": 0.1509920586338852,
+        "depth_bid_1pct_usd": 2099.208771,
+        "depth_ask_1pct_usd": 3449.722918,
+        "slippage_bps_5k": 79.288654,
+        "slippage_bps_20k": 95.125163,
+        "tradeability_class": "MARGINAL",
+        "execution_mode": "none",
+        "btc_regime_state": "RISK_OFF",
+        "decision": "NO_TRADE",
+        "decision_reasons": [
+          "tradeability_marginal",
+          "risk_reward_unattractive"
+        ]
+      },
+      {
+        "symbol": "SPCXXUSDT",
+        "price_usdt": 138.35,
+        "coin_name": "SpaceX tokenized stock (xStock)",
+        "market_cap": 82250984.20630099,
+        "quote_volume_24h": 60393.84,
+        "proxy_liquidity_score": 50.146628,
+        "spread_bps": 21.702959,
+        "slippage_bps": 1108.590767,
+        "liquidity_grade": "D",
+        "liquidity_insufficient": false,
+        "score": 37.23,
+        "raw_score": 46.538758,
+        "penalty_multiplier": 0.8,
+        "components": {
+          "trend": 20.0,
+          "pullback": 80.0,
+          "rebound": 32.69,
+          "volume": 14.47
+        },
+        "penalties": {
+          "low_liquidity": 0.8
+        },
+        "flags": [
+          "low_liquidity"
+        ],
+        "risk_flags": [],
+        "reasons": [
+          "Volume source used: mexc",
+          "Weak/no uptrend",
+          "At support level (3.3% from EMA20)",
+          "Moderate rebound",
+          "⚠️ Low liquidity"
+        ],
+        "volume_source_used": "mexc",
+        "entry_ready": true,
+        "entry_readiness_reasons": [],
+        "setup_subtype": "pullback_to_ema",
+        "rebound_confirmed": true,
+        "retest_reclaimed": true,
+        "invalidation_anchor_price": 134.31112965059782,
+        "invalidation_anchor_type": "support_level",
+        "invalidation_derivable": true,
+        "analysis": {
+          "trade_levels": {
+            "entry_zone": {
+              "center": 135.3492306190402,
+              "lower": 133.99573831284982,
+              "upper": 136.7027229252306,
+              "tolerance_pct": 1.0
+            },
+            "invalidation": 134.31112965059782,
+            "targets": [
+              136.3873315874826,
+              137.425432555925,
+              138.4635335243674
+            ],
+            "atr_value": 3.1524062027785327
+          }
+        },
+        "stop_price_initial": 134.31112965059782,
+        "stop_source": "invalidation",
+        "risk_pct_to_stop": 0.766979585842107,
+        "rr_to_target_1": 1.0,
+        "rr_to_target_2": 2.0,
+        "rr_to_target_3": 3.0,
+        "risk_acceptable": false,
+        "discovery": false,
+        "discovery_age_days": 185,
+        "discovery_source": "cmc_date_added",
+        "setup_score": 37.23,
+        "best_setup_type": "pullback",
+        "best_setup_score": 37.23,
+        "setup_weight": 0.9,
+        "global_score": 33.507,
+        "confluence": 2,
+        "valid_setups": [
+          "pullback",
+          "reversal"
+        ],
+        "rank": 11,
+        "global_volume_24h_usd": 12439421.902788503,
+        "turnover_24h": 0.15123736235894863,
+        "mexc_share_24h": 0.004855035906971023,
+        "spread_pct": 0.2170295883672017,
+        "depth_bid_1pct_usd": 14668.67305,
+        "depth_ask_1pct_usd": 8873.93748,
+        "slippage_bps_5k": 34.745074,
+        "slippage_bps_20k": 1108.590767,
+        "tradeability_class": "MARGINAL",
+        "execution_mode": "none",
+        "btc_regime_state": "RISK_OFF",
+        "decision": "NO_TRADE",
+        "decision_reasons": [
+          "tradeability_marginal",
+          "risk_reward_unattractive",
+          "insufficient_edge"
+        ]
+      },
+      {
+        "symbol": "APEPEUSDT",
+        "price_usdt": 1.4795e-06,
+        "coin_name": "Ape and Pepe",
+        "market_cap": 310265893.38451946,
+        "quote_volume_24h": 61864.5603430899,
+        "proxy_liquidity_score": 53.958944,
+        "spread_bps": 4.055698,
+        "slippage_bps": null,
+        "liquidity_grade": "D",
+        "liquidity_insufficient": true,
+        "score": 40.51,
+        "raw_score": 50.643461,
+        "penalty_multiplier": 0.8,
+        "components": {
+          "drawdown": 0.0,
+          "base": 88.81,
+          "reclaim": 60.0,
+          "volume": 0.0
+        },
+        "penalties": {
+          "low_liquidity": 0.8
+        },
+        "flags": [
+          "low_liquidity"
+        ],
+        "risk_flags": [],
+        "reasons": [
+          "Volume source used: mexc",
+          "Clean base formation detected",
+          "Partial reclaim in progress",
+          "⚠️ Low liquidity"
+        ],
+        "volume_source_used": "mexc",
+        "entry_ready": true,
+        "entry_readiness_reasons": [],
+        "setup_subtype": "reversal_base_reclaim",
+        "rebound_confirmed": true,
+        "retest_reclaimed": true,
+        "invalidation_anchor_price": 9.945e-07,
+        "invalidation_anchor_type": "base_low",
+        "invalidation_derivable": true,
+        "analysis": {
+          "trade_levels": {
+            "entry_trigger": 1.441713689606623e-06,
+            "invalidation": 9.945e-07,
+            "targets": [
+              1.8889273792132462e-06,
+              2.3361410688198693e-06,
+              2.7833547584264924e-06
+            ],
+            "atr_value": 1.0879025716161087e-07
+          }
+        },
+        "stop_price_initial": 9.945e-07,
+        "stop_source": "invalidation",
+        "risk_pct_to_stop": 31.019590979166402,
+        "rr_to_target_1": 1.0,
+        "rr_to_target_2": 2.0,
+        "rr_to_target_3": 3.0,
+        "risk_acceptable": false,
+        "discovery": false,
+        "discovery_age_days": 869,
+        "discovery_source": "cmc_date_added",
+        "setup_score": 40.51,
+        "best_setup_type": "reversal",
+        "best_setup_score": 40.51,
+        "setup_weight": 0.8,
+        "global_score": 32.408,
+        "confluence": 2,
+        "valid_setups": [
+          "pullback",
+          "reversal"
+        ],
+        "reclaim_confirmed": true,
+        "rank": 12,
+        "global_volume_24h_usd": 10502146.411223952,
+        "turnover_24h": 0.033848858785804105,
+        "mexc_share_24h": 0.00589065872067575,
+        "spread_pct": 0.04055698256050055,
+        "depth_bid_1pct_usd": 30.2771459052,
+        "depth_ask_1pct_usd": 47.2859280219,
+        "slippage_bps_5k": null,
+        "slippage_bps_20k": null,
+        "tradeability_class": "MARGINAL",
+        "execution_mode": "none",
+        "btc_regime_state": "RISK_OFF",
+        "decision": "NO_TRADE",
+        "decision_reasons": [
+          "tradeability_marginal",
+          "risk_reward_unattractive"
+        ]
+      },
+      {
+        "symbol": "ELSAUSDT",
+        "price_usdt": 0.10509,
+        "coin_name": "HeyElsa",
+        "market_cap": 26828188.58172493,
+        "quote_volume_24h": 64214.33097,
+        "proxy_liquidity_score": 58.357771,
+        "spread_bps": 0.951611,
+        "slippage_bps": 1093.491572,
+        "liquidity_grade": "D",
+        "liquidity_insufficient": false,
+        "score": 35.2,
+        "raw_score": 44.0,
+        "penalty_multiplier": 0.8,
+        "components": {
+          "trend": 60.0,
+          "pullback": 20.0,
+          "rebound": 60.0,
+          "volume": 0.0
+        },
+        "penalties": {
+          "low_liquidity": 0.8
+        },
+        "flags": [
+          "low_liquidity"
+        ],
+        "risk_flags": [],
+        "reasons": [
+          "Volume source used: mexc",
+          "Moderate uptrend (33.9% above EMA50)",
+          "No clear pullback",
+          "Moderate rebound",
+          "⚠️ Low liquidity"
+        ],
+        "volume_source_used": "mexc",
+        "entry_ready": true,
+        "entry_readiness_reasons": [],
+        "setup_subtype": "pullback_to_ema",
+        "rebound_confirmed": true,
+        "retest_reclaimed": true,
+        "invalidation_anchor_price": 0.0991290800473724,
+        "invalidation_anchor_type": "support_level",
+        "invalidation_derivable": true,
+        "analysis": {
+          "trade_levels": {
+            "entry_zone": {
+              "center": 0.10306851833927676,
+              "lower": 0.102037833155884,
+              "upper": 0.10409920352266952,
+              "tolerance_pct": 1.0
+            },
+            "invalidation": 0.0991290800473724,
+            "targets": [
+              0.10700795663118111,
+              0.11094739492308546,
+              0.11488683321498981
+            ],
+            "atr_value": 0.00567640681046258
+          }
+        },
+        "stop_price_initial": 0.0991290800473724,
+        "stop_source": "invalidation",
+        "risk_pct_to_stop": 3.8221547717768374,
+        "rr_to_target_1": 1.0,
+        "rr_to_target_2": 2.0,
+        "rr_to_target_3": 3.0,
+        "risk_acceptable": false,
+        "discovery": false,
+        "discovery_age_days": 325,
+        "discovery_source": "cmc_date_added",
+        "setup_score": 35.2,
+        "best_setup_type": "pullback",
+        "best_setup_score": 35.2,
+        "setup_weight": 0.9,
+        "global_score": 31.68,
+        "confluence": 2,
+        "valid_setups": [
+          "pullback",
+          "reversal"
+        ],
+        "rank": 13,
+        "global_volume_24h_usd": 17879930.78372182,
+        "turnover_24h": 0.6664606046455717,
+        "mexc_share_24h": 0.003591419438181594,
+        "spread_pct": 0.009516106009417255,
+        "depth_bid_1pct_usd": 1466.3473159,
+        "depth_ask_1pct_usd": 1366.3071558,
+        "slippage_bps_5k": 125.765927,
+        "slippage_bps_20k": 1093.491572,
+        "tradeability_class": "MARGINAL",
+        "execution_mode": "none",
+        "btc_regime_state": "RISK_OFF",
+        "decision": "NO_TRADE",
+        "decision_reasons": [
+          "tradeability_marginal",
+          "risk_reward_unattractive",
+          "insufficient_edge"
+        ]
+      },
+      {
+        "symbol": "HYPEUSDT",
+        "price_usdt": 61.07,
+        "coin_name": "Hyperliquid",
+        "market_cap": 15291830920.043243,
+        "quote_volume_24h": 7440514.74,
+        "proxy_liquidity_score": 96.774194,
+        "spread_bps": 11.459442,
+        "slippage_bps": 62.084094,
+        "liquidity_grade": "C",
+        "liquidity_insufficient": false,
+        "score": 37.06,
+        "raw_score": 37.057351,
+        "penalty_multiplier": 1.0,
+        "components": {
+          "drawdown": 0.0,
+          "base": 82.69,
+          "reclaim": 30.62,
+          "volume": 0.0
+        },
+        "penalties": {},
+        "flags": [],
+        "risk_flags": [],
+        "reasons": [
+          "Volume source used: mexc",
+          "Clean base formation detected",
+          "Partial reclaim in progress"
+        ],
+        "volume_source_used": "mexc",
+        "entry_ready": false,
+        "entry_readiness_reasons": [
+          "retest_not_reclaimed"
+        ],
+        "setup_subtype": "reversal_base_reclaim",
+        "rebound_confirmed": true,
+        "retest_reclaimed": false,
+        "invalidation_anchor_price": 56.02,
+        "invalidation_anchor_type": "base_low",
+        "invalidation_derivable": true,
+        "analysis": {
+          "trade_levels": {
+            "entry_trigger": 63.946486521656354,
+            "invalidation": 56.02,
+            "targets": [
+              71.8729730433127,
+              79.79945956496906,
+              87.72594608662541
+            ],
+            "atr_value": 5.731567074635057
+          }
+        },
+        "stop_price_initial": 56.02,
+        "stop_source": "invalidation",
+        "risk_pct_to_stop": 12.395499663569378,
+        "rr_to_target_1": 0.9999999999999991,
+        "rr_to_target_2": 2.0,
+        "rr_to_target_3": 3.000000000000001,
+        "risk_acceptable": true,
+        "discovery": false,
+        "discovery_age_days": 878,
+        "discovery_source": "cmc_date_added",
+        "setup_score": 37.06,
+        "best_setup_type": "reversal",
+        "best_setup_score": 37.06,
+        "setup_weight": 0.8,
+        "global_score": 29.648,
+        "confluence": 2,
+        "valid_setups": [
+          "pullback",
+          "reversal"
+        ],
+        "reclaim_confirmed": false,
+        "rank": 14,
+        "global_volume_24h_usd": 1007346079.4083842,
+        "turnover_24h": 0.06587478534620991,
+        "mexc_share_24h": 0.0073862547262504115,
+        "spread_pct": 0.11459441761479953,
+        "depth_bid_1pct_usd": 21127.6465,
+        "depth_ask_1pct_usd": 15198.3547,
+        "slippage_bps_5k": 30.683984,
+        "slippage_bps_20k": 62.084094,
+        "tradeability_class": "MARGINAL",
+        "execution_mode": "none",
+        "btc_regime_state": "RISK_OFF",
+        "decision": "NO_TRADE",
+        "decision_reasons": [
+          "tradeability_marginal",
+          "insufficient_edge",
+          "entry_not_confirmed",
+          "retest_not_reclaimed"
+        ]
+      },
+      {
+        "symbol": "SENTUSDT",
+        "price_usdt": 0.02413,
+        "coin_name": "Sentient",
+        "market_cap": 174421140.36631355,
+        "quote_volume_24h": 58819.50572,
+        "proxy_liquidity_score": 42.228739,
+        "spread_bps": 4.13993,
+        "slippage_bps": 34.279887,
+        "liquidity_grade": "B",
+        "liquidity_insufficient": false,
+        "score": 35.47,
+        "raw_score": 44.333333,
+        "penalty_multiplier": 0.8,
+        "components": {
+          "drawdown": 0.0,
+          "base": 67.78,
+          "reclaim": 60.0,
+          "volume": 0.0
+        },
+        "penalties": {
+          "low_liquidity": 0.8
+        },
+        "flags": [
+          "low_liquidity"
+        ],
+        "risk_flags": [],
+        "reasons": [
+          "Volume source used: mexc",
+          "Clean base formation detected",
+          "Partial reclaim in progress",
+          "⚠️ Low liquidity"
+        ],
+        "volume_source_used": "mexc",
+        "entry_ready": true,
+        "entry_readiness_reasons": [],
+        "setup_subtype": "reversal_base_reclaim",
+        "rebound_confirmed": true,
+        "retest_reclaimed": true,
+        "invalidation_anchor_price": 0.0153,
+        "invalidation_anchor_type": "base_low",
+        "invalidation_derivable": true,
+        "analysis": {
+          "trade_levels": {
+            "entry_trigger": 0.022288639272527135,
+            "invalidation": 0.0153,
+            "targets": [
+              0.02927727854505427,
+              0.03626591781758141,
+              0.043254557090108545
+            ],
+            "atr_value": 0.0022514306004057763
+          }
+        },
+        "stop_price_initial": 0.0153,
+        "stop_source": "invalidation",
+        "risk_pct_to_stop": 31.355163440333023,
+        "rr_to_target_1": 0.9999999999999998,
+        "rr_to_target_2": 2.0,
+        "rr_to_target_3": 3.0000000000000004,
+        "risk_acceptable": false,
+        "discovery": false,
+        "discovery_age_days": 322,
+        "discovery_source": "cmc_date_added",
+        "setup_score": 35.47,
+        "best_setup_type": "reversal",
+        "best_setup_score": 35.47,
+        "setup_weight": 0.8,
+        "global_score": 28.376,
+        "confluence": 2,
+        "valid_setups": [
+          "pullback",
+          "reversal"
+        ],
+        "reclaim_confirmed": true,
+        "rank": 15,
+        "global_volume_24h_usd": 12795543.29538077,
+        "turnover_24h": 0.0733600483777826,
+        "mexc_share_24h": 0.0045968744243344494,
+        "spread_pct": 0.041399296211962706,
+        "depth_bid_1pct_usd": 1819.4684519000002,
+        "depth_ask_1pct_usd": 138753.7684029,
+        "slippage_bps_5k": 31.552331,
+        "slippage_bps_20k": 34.279887,
+        "tradeability_class": "MARGINAL",
+        "execution_mode": "none",
+        "btc_regime_state": "RISK_OFF",
+        "decision": "NO_TRADE",
+        "decision_reasons": [
+          "tradeability_marginal",
+          "risk_reward_unattractive",
+          "insufficient_edge"
+        ]
+      },
+      {
+        "symbol": "QQQONUSDT",
+        "price_usdt": 637.64,
+        "coin_name": "Invesco QQQ Tokenized ETF (Ondo)",
+        "market_cap": 42895715.18382227,
+        "quote_volume_24h": 156448.9,
+        "proxy_liquidity_score": 77.71261,
+        "spread_bps": 44.455964,
+        "slippage_bps": 60.066685,
+        "liquidity_grade": "C",
+        "liquidity_insufficient": false,
+        "score": 32.45,
+        "raw_score": 40.56143,
+        "penalty_multiplier": 0.8,
+        "components": {
+          "drawdown": 0.0,
+          "base": 95.2,
+          "reclaim": 30.0,
+          "volume": 0.0
+        },
+        "penalties": {
+          "low_liquidity": 0.8
+        },
+        "flags": [
+          "low_liquidity"
+        ],
+        "risk_flags": [],
+        "reasons": [
+          "Volume source used: mexc",
+          "Clean base formation detected",
+          "Below EMAs (no reclaim yet)",
+          "⚠️ Low liquidity"
+        ],
+        "volume_source_used": "mexc",
+        "entry_ready": false,
+        "entry_readiness_reasons": [
+          "retest_not_reclaimed"
+        ],
+        "setup_subtype": "reversal_base_reclaim",
+        "rebound_confirmed": false,
+        "retest_reclaimed": false,
+        "invalidation_anchor_price": 608.31,
+        "invalidation_anchor_type": "base_low",
+        "invalidation_derivable": true,
+        "analysis": {
+          "trade_levels": {
+            "entry_trigger": 657.2927125461921,
+            "invalidation": 608.31,
+            "targets": [
+              706.2754250923842,
+              755.2581376385764,
+              804.2408501847685
+            ],
+            "atr_value": 23.416884850968074
+          }
+        },
+        "stop_price_initial": 608.31,
+        "stop_source": "invalidation",
+        "risk_pct_to_stop": 7.45219163566336,
+        "rr_to_target_1": 1.0,
+        "rr_to_target_2": 2.0,
+        "rr_to_target_3": 3.0,
+        "risk_acceptable": true,
+        "discovery": false,
+        "discovery_age_days": 463,
+        "discovery_source": "cmc_date_added",
+        "setup_score": 32.45,
+        "best_setup_type": "reversal",
+        "best_setup_score": 32.45,
+        "setup_weight": 0.8,
+        "global_score": 25.96,
+        "confluence": 2,
+        "valid_setups": [
+          "pullback",
+          "reversal"
+        ],
+        "reclaim_confirmed": false,
+        "rank": 16,
+        "global_volume_24h_usd": 2376929.314890665,
+        "turnover_24h": 0.055411812221914006,
+        "mexc_share_24h": 0.06581975282979603,
+        "spread_pct": 0.44455964246723384,
+        "depth_bid_1pct_usd": 2.54068,
+        "depth_ask_1pct_usd": 632242.25255,
+        "slippage_bps_5k": 60.008015,
+        "slippage_bps_20k": 60.066685,
+        "tradeability_class": "MARGINAL",
+        "execution_mode": "none",
+        "btc_regime_state": "RISK_OFF",
+        "decision": "NO_TRADE",
+        "decision_reasons": [
+          "tradeability_marginal",
+          "insufficient_edge",
+          "entry_not_confirmed",
+          "retest_not_reclaimed"
+        ]
+      },
+      {
+        "symbol": "GOOGLXUSDT",
+        "price_usdt": 272.97,
+        "coin_name": "Alphabet tokenized stock (xStock)",
+        "market_cap": 62479267.52293023,
+        "quote_volume_24h": 59162.12,
+        "proxy_liquidity_score": 45.747801,
+        "spread_bps": 32.942899,
+        "slippage_bps": 1397.258855,
+        "liquidity_grade": "D",
+        "liquidity_insufficient": false,
+        "score": 32.22,
+        "raw_score": 40.280696,
+        "penalty_multiplier": 0.8,
+        "components": {
+          "drawdown": 0.0,
+          "base": 94.27,
+          "reclaim": 30.0,
+          "volume": 0.0
+        },
+        "penalties": {
+          "low_liquidity": 0.8
+        },
+        "flags": [
+          "low_liquidity"
+        ],
+        "risk_flags": [],
+        "reasons": [
+          "Volume source used: mexc",
+          "Clean base formation detected",
+          "Below EMAs (no reclaim yet)",
+          "⚠️ Low liquidity"
+        ],
+        "volume_source_used": "mexc",
+        "entry_ready": false,
+        "entry_readiness_reasons": [
+          "retest_not_reclaimed"
+        ],
+        "setup_subtype": "reversal_base_reclaim",
+        "rebound_confirmed": false,
+        "retest_reclaimed": false,
+        "invalidation_anchor_price": 263.79,
+        "invalidation_anchor_type": "base_low",
+        "invalidation_derivable": true,
+        "analysis": {
+          "trade_levels": {
+            "entry_trigger": 285.8136737376636,
+            "invalidation": 263.79,
+            "targets": [
+              307.83734747532714,
+              329.8610212129907,
+              351.88469495065425
+            ],
+            "atr_value": 9.089292567721388
+          }
+        },
+        "stop_price_initial": 263.79,
+        "stop_source": "invalidation",
+        "risk_pct_to_stop": 7.705605351085536,
+        "rr_to_target_1": 1.0,
+        "rr_to_target_2": 2.0,
+        "rr_to_target_3": 3.0,
+        "risk_acceptable": true,
+        "discovery": false,
+        "discovery_age_days": 527,
+        "discovery_source": "cmc_date_added",
+        "setup_score": 32.22,
+        "best_setup_type": "reversal",
+        "best_setup_score": 32.22,
+        "setup_weight": 0.8,
+        "global_score": 25.776,
+        "confluence": 2,
+        "valid_setups": [
+          "pullback",
+          "reversal"
+        ],
+        "reclaim_confirmed": false,
+        "rank": 17,
+        "global_volume_24h_usd": 16880579.164282467,
+        "turnover_24h": 0.27017889027087594,
+        "mexc_share_24h": 0.0035047446787359543,
+        "spread_pct": 0.3294289897510898,
+        "depth_bid_1pct_usd": 5873.12447,
+        "depth_ask_1pct_usd": 7469.615269999999,
+        "slippage_bps_5k": 22.816355,
+        "slippage_bps_20k": 1397.258855,
+        "tradeability_class": "MARGINAL",
+        "execution_mode": "none",
+        "btc_regime_state": "RISK_OFF",
+        "decision": "NO_TRADE",
+        "decision_reasons": [
+          "tradeability_marginal",
+          "insufficient_edge",
+          "entry_not_confirmed",
+          "retest_not_reclaimed"
+        ]
+      },
+      {
+        "symbol": "APEUSDT",
+        "price_usdt": 0.0505,
+        "coin_name": "ApeCoin",
+        "market_cap": 50158372.596815966,
+        "quote_volume_24h": 1618478.1789,
+        "proxy_liquidity_score": 90.909091,
+        "spread_bps": 11.904762,
+        "slippage_bps": 14056.159706,
+        "liquidity_grade": "D",
+        "liquidity_insufficient": false,
+        "score": 30.0,
+        "raw_score": 30.0,
+        "penalty_multiplier": 1.0,
+        "components": {
+          "drawdown": 100.0,
+          "base": 0.0,
+          "reclaim": 0.0,
+          "volume": 100.0
+        },
+        "penalties": {},
+        "flags": [],
+        "risk_flags": [],
+        "reasons": [
+          "Volume source used: mexc",
+          "Strong drawdown setup (71.1% from ATH)",
+          "No base detected (still declining)",
+          "Below EMAs (no reclaim yet)",
+          "Strong volume (3.9x average)"
+        ],
+        "volume_source_used": "mexc",
+        "entry_ready": false,
+        "entry_readiness_reasons": [
+          "retest_not_reclaimed"
+        ],
+        "setup_subtype": "reversal_base_reclaim",
+        "rebound_confirmed": true,
+        "retest_reclaimed": false,
+        "invalidation_anchor_price": 0.0661,
+        "invalidation_anchor_type": "base_low",
+        "invalidation_derivable": true,
+        "analysis": {
+          "trade_levels": {
+            "entry_trigger": 0.058646811344696854,
+            "invalidation": 0.0661,
+            "targets": [
+              0.07408730932391427,
+              0.0895278073031317,
+              0.10496830528234911
+            ],
+            "atr_value": 0.007720248989608709
+          }
+        },
+        "stop_price_initial": 0.043206313365479435,
+        "stop_source": "atr_fallback",
+        "risk_pct_to_stop": 26.327941153468405,
+        "rr_to_target_1": 1.0,
+        "rr_to_target_2": 2.0000000000000004,
+        "rr_to_target_3": 3.0,
+        "risk_acceptable": false,
+        "discovery": false,
+        "discovery_age_days": 1729,
+        "discovery_source": "cmc_date_added",
+        "setup_score": 30.0,
+        "best_setup_type": "reversal",
+        "best_setup_score": 30.0,
+        "setup_weight": 0.8,
+        "global_score": 24.0,
+        "confluence": 2,
+        "valid_setups": [
+          "pullback",
+          "reversal"
+        ],
+        "reclaim_confirmed": false,
+        "rank": 18,
+        "global_volume_24h_usd": 71583989.81834237,
+        "turnover_24h": 1.4271593377590264,
+        "mexc_share_24h": 0.022609499456612964,
+        "spread_pct": 0.11904761904762796,
+        "depth_bid_1pct_usd": 8676.3576282,
+        "depth_ask_1pct_usd": 2648.5110704,
+        "slippage_bps_5k": 2343.638326,
+        "slippage_bps_20k": 14056.159706,
+        "tradeability_class": "MARGINAL",
+        "execution_mode": "none",
+        "btc_regime_state": "RISK_OFF",
+        "decision": "NO_TRADE",
+        "decision_reasons": [
+          "tradeability_marginal",
+          "risk_reward_unattractive",
+          "insufficient_edge",
+          "entry_not_confirmed",
+          "retest_not_reclaimed"
+        ]
+      },
+      {
+        "symbol": "TELUSDT",
+        "price_usdt": 0.001471,
+        "coin_name": "Telcoin",
+        "market_cap": 137521590.8953082,
+        "quote_volume_24h": 264609.387045,
+        "proxy_liquidity_score": 82.991202,
+        "spread_bps": 6.800408,
+        "slippage_bps": 5570.113082,
+        "liquidity_grade": "D",
+        "liquidity_insufficient": false,
+        "score": 25.6,
+        "raw_score": 32.0,
+        "penalty_multiplier": 0.8,
+        "components": {
+          "trend": 60.0,
+          "pullback": 20.0,
+          "rebound": 0.0,
+          "volume": 0.0
+        },
+        "penalties": {
+          "low_liquidity": 0.8
+        },
+        "flags": [
+          "low_liquidity"
+        ],
+        "risk_flags": [],
+        "reasons": [
+          "Volume source used: mexc",
+          "Moderate uptrend (16.1% above EMA50)",
+          "No clear pullback",
+          "No rebound yet",
+          "⚠️ Low liquidity"
+        ],
+        "volume_source_used": "mexc",
+        "entry_ready": false,
+        "entry_readiness_reasons": [
+          "rebound_not_confirmed"
+        ],
+        "setup_subtype": "pullback_to_ema",
+        "rebound_confirmed": false,
+        "retest_reclaimed": false,
+        "invalidation_anchor_price": 0.0019321001715977928,
+        "invalidation_anchor_type": "support_level",
+        "invalidation_derivable": true,
+        "analysis": {
+          "trade_levels": {
+            "entry_zone": {
+              "center": 0.0019430535225683659,
+              "lower": 0.0019236229873426823,
+              "upper": 0.0019624840577940495,
+              "tolerance_pct": 1.0
+            },
+            "invalidation": 0.0019321001715977928,
+            "targets": [
+              0.001954006873538939,
+              0.001964960224509512,
+              0.001975913575480085
+            ],
+            "atr_value": 8.612847905712004e-05
+          }
+        },
+        "stop_price_initial": 0.0019321001715977928,
+        "stop_source": "invalidation",
+        "risk_pct_to_stop": 0.5637184381876801,
+        "rr_to_target_1": 1.0,
+        "rr_to_target_2": 2.0,
+        "rr_to_target_3": 3.0,
+        "risk_acceptable": false,
+        "discovery": false,
+        "discovery_age_days": 3252,
+        "discovery_source": "cmc_date_added",
+        "setup_score": 25.6,
+        "best_setup_type": "pullback",
+        "best_setup_score": 25.6,
+        "setup_weight": 0.9,
+        "global_score": 23.04,
+        "confluence": 2,
+        "valid_setups": [
+          "pullback",
+          "reversal"
+        ],
+        "rank": 19,
+        "global_volume_24h_usd": 6961621.195744308,
+        "turnover_24h": 0.050622023424990906,
+        "mexc_share_24h": 0.0380097364686774,
+        "spread_pct": 0.06800408024482371,
+        "depth_bid_1pct_usd": 153.83386915,
+        "depth_ask_1pct_usd": 132.48594729,
+        "slippage_bps_5k": 846.862167,
+        "slippage_bps_20k": 5570.113082,
+        "tradeability_class": "MARGINAL",
+        "execution_mode": "none",
+        "btc_regime_state": "RISK_OFF",
+        "decision": "NO_TRADE",
+        "decision_reasons": [
+          "tradeability_marginal",
+          "risk_reward_unattractive",
+          "insufficient_edge",
+          "entry_not_confirmed",
+          "rebound_not_confirmed"
+        ]
+      },
+      {
+        "symbol": "BSVUSDT",
+        "price_usdt": 14.59,
+        "coin_name": "Bitcoin SV",
+        "market_cap": 294129409.9672356,
+        "quote_volume_24h": 73611.07,
+        "proxy_liquidity_score": 65.982405,
+        "spread_bps": 20.569078,
+        "slippage_bps": 87.977685,
+        "liquidity_grade": "C",
+        "liquidity_insufficient": false,
+        "score": 28.54,
+        "raw_score": 35.670172,
+        "penalty_multiplier": 0.8,
+        "components": {
+          "drawdown": 0.0,
+          "base": 0.0,
+          "reclaim": 68.86,
+          "volume": 27.09
+        },
+        "penalties": {
+          "low_liquidity": 0.8
+        },
+        "flags": [
+          "low_liquidity"
+        ],
+        "risk_flags": [],
+        "reasons": [
+          "Volume source used: mexc",
+          "No base detected (still declining)",
+          "Reclaimed EMAs (-1.3% above EMA50)",
+          "⚠️ Low liquidity"
+        ],
+        "volume_source_used": "mexc",
+        "entry_ready": false,
+        "entry_readiness_reasons": [
+          "retest_not_reclaimed"
+        ],
+        "setup_subtype": "reversal_base_reclaim",
+        "rebound_confirmed": true,
+        "retest_reclaimed": false,
+        "invalidation_anchor_price": 13.18,
+        "invalidation_anchor_type": "base_low",
+        "invalidation_derivable": true,
+        "analysis": {
+          "trade_levels": {
+            "entry_trigger": 14.131388589233051,
+            "invalidation": 13.18,
+            "targets": [
+              15.082777178466102,
+              16.034165767699154,
+              16.985554356932205
+            ],
+            "atr_value": 1.1191982125862032
+          }
+        },
+        "stop_price_initial": 13.18,
+        "stop_source": "invalidation",
+        "risk_pct_to_stop": 6.732449420844111,
+        "rr_to_target_1": 1.0,
+        "rr_to_target_2": 2.0,
+        "rr_to_target_3": 3.0,
+        "risk_acceptable": true,
+        "discovery": false,
+        "discovery_age_days": 2953,
+        "discovery_source": "cmc_date_added",
+        "setup_score": 28.54,
+        "best_setup_type": "reversal",
+        "best_setup_score": 28.54,
+        "setup_weight": 0.8,
+        "global_score": 22.832,
+        "confluence": 2,
+        "valid_setups": [
+          "pullback",
+          "reversal"
+        ],
+        "reclaim_confirmed": false,
+        "rank": 20,
+        "global_volume_24h_usd": 10301689.876477014,
+        "turnover_24h": 0.035024344820276776,
+        "mexc_share_24h": 0.007145533488450695,
+        "spread_pct": 0.20569077819677312,
+        "depth_bid_1pct_usd": 11928.7572108,
+        "depth_ask_1pct_usd": 11327.4458456,
+        "slippage_bps_5k": 32.892134,
+        "slippage_bps_20k": 87.977685,
+        "tradeability_class": "MARGINAL",
+        "execution_mode": "none",
+        "btc_regime_state": "RISK_OFF",
+        "decision": "NO_TRADE",
+        "decision_reasons": [
+          "tradeability_marginal",
+          "insufficient_edge",
+          "entry_not_confirmed",
+          "retest_not_reclaimed"
+        ]
+      }
+    ]
+  },
+  "trade_candidates": [
+    {
+      "rank": 1,
+      "symbol": "ALGOUSDT",
+      "coin_name": "Algorand",
+      "decision": "WAIT",
+      "decision_reasons": [
+        "tradeability_marginal",
+        "entry_not_confirmed",
+        "rebound_not_confirmed",
+        "entry_too_early"
+      ],
+      "entry_price_usdt": 0.09935013690560929,
+      "current_price_usdt": 0.09893,
+      "distance_to_entry_pct": -0.42288507967376265,
+      "entry_state": "early",
+      "stop_price_initial": 0.08899159157591587,
+      "stop_source": "atr_fallback",
+      "risk_pct_to_stop": 10.426302018622161,
+      "target_1_price": 0.10970868223530271,
+      "target_2_price": 0.12006722756499613,
+      "target_3_price": 0.13042577289468954,
+      "rr_to_target_1": 1.0,
+      "rr_to_target_2": 2.0,
+      "best_setup_type": "pullback",
+      "setup_subtype": "pullback_to_ema",
+      "setup_score": 54.4,
+      "global_score": 48.96,
+      "entry_ready": false,
+      "entry_readiness_reasons": [
+        "rebound_not_confirmed"
+      ],
+      "tradeability_class": "MARGINAL",
+      "execution_mode": "none",
+      "spread_pct": 0.30447579417437187,
+      "depth_bid_1pct_usd": 1583.6865125,
+      "depth_ask_1pct_usd": 50358.0944447,
+      "slippage_bps_5k": 91.117883,
+      "slippage_bps_20k": 96.613853,
+      "risk_acceptable": true,
+      "market_cap_usd": 899133126.6890715,
+      "btc_regime": "RISK_OFF",
+      "flags": [
+        "low_liquidity"
+      ]
+    },
+    {
+      "rank": 2,
+      "symbol": "SOMIUSDT",
+      "coin_name": "Somnia",
+      "decision": "WAIT",
+      "decision_reasons": [
+        "tradeability_marginal",
+        "entry_chased"
+      ],
+      "entry_price_usdt": 0.13161859883939714,
+      "current_price_usdt": 0.13688,
+      "distance_to_entry_pct": 3.9974602426993577,
+      "entry_state": "chased",
+      "stop_price_initial": 0.10668,
+      "stop_source": "invalidation",
+      "risk_pct_to_stop": 18.947625228731972,
+      "target_1_price": 0.15655719767879428,
+      "target_2_price": 0.18149579651819142,
+      "target_3_price": 0.20643439535758856,
+      "rr_to_target_1": 1.0,
+      "rr_to_target_2": 2.0,
+      "best_setup_type": "reversal",
+      "setup_subtype": "reversal_base_reclaim",
+      "setup_score": 57.91,
+      "global_score": 46.328,
+      "entry_ready": true,
+      "entry_readiness_reasons": [],
+      "tradeability_class": "MARGINAL",
+      "execution_mode": "none",
+      "spread_pct": 0.1535031614341696,
+      "depth_bid_1pct_usd": 38740.7386506,
+      "depth_ask_1pct_usd": 46897.6768156,
+      "slippage_bps_5k": 14.61419,
+      "slippage_bps_20k": 36.550929,
+      "risk_acceptable": true,
+      "market_cap_usd": 39350761.223357104,
+      "btc_regime": "RISK_OFF",
+      "flags": [
+        "low_liquidity"
+      ]
+    },
+    {
+      "rank": 3,
+      "symbol": "ALLOUSDT",
+      "coin_name": "Allora",
+      "decision": "WAIT",
+      "decision_reasons": [
+        "tradeability_marginal",
+        "entry_chased"
+      ],
+      "entry_price_usdt": 0.12088731122208657,
+      "current_price_usdt": 0.12854,
+      "distance_to_entry_pct": 6.330431788539315,
+      "entry_state": "chased",
+      "stop_price_initial": 0.10704,
+      "stop_source": "invalidation",
+      "risk_pct_to_stop": 11.454726788196291,
+      "target_1_price": 0.13473462244417314,
+      "target_2_price": 0.1485819336662597,
+      "target_3_price": 0.16242924488834629,
+      "rr_to_target_1": 1.0,
+      "rr_to_target_2": 2.0,
+      "best_setup_type": "reversal",
+      "setup_subtype": "reversal_base_reclaim",
+      "setup_score": 56.0,
+      "global_score": 44.8,
+      "entry_ready": true,
+      "entry_readiness_reasons": [],
+      "tradeability_class": "MARGINAL",
+      "execution_mode": "none",
+      "spread_pct": 0.06999805560957165,
+      "depth_bid_1pct_usd": 67215.3720085,
+      "depth_ask_1pct_usd": 38187.4863614,
+      "slippage_bps_5k": 13.704095,
+      "slippage_bps_20k": 36.43598,
+      "risk_acceptable": true,
+      "market_cap_usd": 25723208.036633503,
+      "btc_regime": "RISK_OFF",
+      "flags": [
+        "low_liquidity"
+      ]
+    },
+    {
+      "rank": 4,
+      "symbol": "INITUSDT",
+      "coin_name": "Initia",
+      "decision": "WAIT",
+      "decision_reasons": [
+        "tradeability_marginal",
+        "entry_late"
+      ],
+      "entry_price_usdt": 0.13820391642610658,
+      "current_price_usdt": 0.13934,
+      "distance_to_entry_pct": 0.8220342833054506,
+      "entry_state": "late",
+      "stop_price_initial": 0.12416116624551665,
+      "stop_source": "invalidation",
+      "risk_pct_to_stop": 10.160891632979268,
+      "target_1_price": 0.1522466666066965,
+      "target_2_price": 0.16628941678728643,
+      "target_3_price": 0.18033216696787635,
+      "rr_to_target_1": 1.0,
+      "rr_to_target_2": 2.0,
+      "best_setup_type": "pullback",
+      "setup_subtype": "pullback_to_ema",
+      "setup_score": 48.0,
+      "global_score": 43.2,
+      "entry_ready": true,
+      "entry_readiness_reasons": [],
+      "tradeability_class": "MARGINAL",
+      "execution_mode": "none",
+      "spread_pct": 0.06455546390274126,
+      "depth_bid_1pct_usd": 1367.0797458,
+      "depth_ask_1pct_usd": 640.0851326,
+      "slippage_bps_5k": 1850.280449,
+      "slippage_bps_20k": 8841.978277,
+      "risk_acceptable": true,
+      "market_cap_usd": 30782735.1561337,
+      "btc_regime": "RISK_OFF",
+      "flags": [
+        "low_liquidity"
+      ]
+    },
+    {
+      "rank": 5,
+      "symbol": "FIGHTUSDT",
+      "coin_name": "FIGHT",
+      "decision": "NO_TRADE",
+      "decision_reasons": [
+        "tradeability_marginal",
+        "risk_reward_unattractive",
+        "entry_chased"
+      ],
+      "entry_price_usdt": 0.026169278178828876,
+      "current_price_usdt": 0.031243,
+      "distance_to_entry_pct": 19.388084709481213,
+      "entry_state": "chased",
+      "stop_price_initial": 0.022549313875723717,
+      "stop_source": "invalidation",
+      "risk_pct_to_stop": 13.83287792031549,
+      "target_1_price": 0.029789242481934035,
+      "target_2_price": 0.0334092067850392,
+      "target_3_price": 0.03702917108814435,
+      "rr_to_target_1": 1.0,
+      "rr_to_target_2": 2.000000000000001,
+      "best_setup_type": "pullback",
+      "setup_subtype": "pullback_to_ema",
+      "setup_score": 64.73,
+      "global_score": 58.257,
+      "entry_ready": true,
+      "entry_readiness_reasons": [],
+      "tradeability_class": "MARGINAL",
+      "execution_mode": "none",
+      "spread_pct": 0.2533959873622735,
+      "depth_bid_1pct_usd": 1251.75825904,
+      "depth_ask_1pct_usd": 385.47764352,
+      "slippage_bps_5k": 140.238795,
+      "slippage_bps_20k": 1825.047615,
+      "risk_acceptable": false,
+      "market_cap_usd": 94627063.86791502,
+      "btc_regime": "RISK_OFF",
+      "flags": []
+    },
+    {
+      "rank": 6,
+      "symbol": "VRUSDT",
+      "coin_name": "Victoria VR",
+      "decision": "NO_TRADE",
+      "decision_reasons": [
+        "tradeability_marginal",
+        "risk_reward_unattractive",
+        "entry_late"
+      ],
+      "entry_price_usdt": 0.0016750766775671588,
+      "current_price_usdt": 0.001718,
+      "distance_to_entry_pct": 2.5624691100816888,
+      "entry_state": "late",
+      "stop_price_initial": 0.0016690819021620313,
+      "stop_source": "invalidation",
+      "risk_pct_to_stop": 0.3578806561759427,
+      "target_1_price": 0.0016810714529722863,
+      "target_2_price": 0.0016870662283774139,
+      "target_3_price": 0.0016930610037825414,
+      "rr_to_target_1": 1.0,
+      "rr_to_target_2": 2.0,
+      "best_setup_type": "pullback",
+      "setup_subtype": "pullback_to_ema",
+      "setup_score": 56.34,
+      "global_score": 50.706,
+      "entry_ready": true,
+      "entry_readiness_reasons": [],
+      "tradeability_class": "MARGINAL",
+      "execution_mode": "none",
+      "spread_pct": 0.058190282222876505,
+      "depth_bid_1pct_usd": 2041.8188538,
+      "depth_ask_1pct_usd": 3719.08886655,
+      "slippage_bps_5k": 463.836193,
+      "slippage_bps_20k": 16976.35768,
+      "risk_acceptable": false,
+      "market_cap_usd": 28838479.488890752,
+      "btc_regime": "RISK_OFF",
+      "flags": [
+        "low_liquidity"
+      ]
+    },
+    {
+      "rank": 7,
+      "symbol": "MBGUSDT",
+      "coin_name": "MultiBank Group",
+      "decision": "NO_TRADE",
+      "decision_reasons": [
+        "tradeability_marginal",
+        "risk_reward_unattractive",
+        "entry_not_confirmed",
+        "rebound_not_confirmed",
+        "entry_too_early"
+      ],
+      "entry_price_usdt": 0.10403887668416184,
+      "current_price_usdt": 0.1034,
+      "distance_to_entry_pct": -0.6140749540206158,
+      "entry_state": "early",
+      "stop_price_initial": 0.10398987483201567,
+      "stop_source": "invalidation",
+      "risk_pct_to_stop": 0.04709955903784353,
+      "target_1_price": 0.104087878536308,
+      "target_2_price": 0.10413688038845417,
+      "target_3_price": 0.10418588224060034,
+      "rr_to_target_1": 1.0,
+      "rr_to_target_2": 2.0,
+      "best_setup_type": "pullback",
+      "setup_subtype": "pullback_to_ema",
+      "setup_score": 49.6,
+      "global_score": 44.64,
+      "entry_ready": false,
+      "entry_readiness_reasons": [
+        "rebound_not_confirmed"
+      ],
+      "tradeability_class": "MARGINAL",
+      "execution_mode": "none",
+      "spread_pct": 0.38684719535783135,
+      "depth_bid_1pct_usd": 1026.662922,
+      "depth_ask_1pct_usd": 1579.720463,
+      "slippage_bps_5k": 122.203725,
+      "slippage_bps_20k": 173.822924,
+      "risk_acceptable": false,
+      "market_cap_usd": 34055978.68677483,
+      "btc_regime": "RISK_OFF",
+      "flags": []
+    },
+    {
+      "rank": 8,
+      "symbol": "STRKUSDT",
+      "coin_name": "Starknet",
+      "decision": "NO_TRADE",
+      "decision_reasons": [
+        "tradeability_marginal",
+        "risk_reward_unattractive",
+        "entry_not_confirmed",
+        "rebound_not_confirmed",
+        "entry_too_early"
+      ],
+      "entry_price_usdt": 0.0464670362340016,
+      "current_price_usdt": 0.04423,
+      "distance_to_entry_pct": -4.814243419219155,
+      "entry_state": "early",
+      "stop_price_initial": 0.04484618685253106,
+      "stop_source": "invalidation",
+      "risk_pct_to_stop": 3.488170352221652,
+      "target_1_price": 0.048087885615472135,
+      "target_2_price": 0.04970873499694267,
+      "target_3_price": 0.05132958437841321,
+      "rr_to_target_1": 1.0,
+      "rr_to_target_2": 2.0,
+      "best_setup_type": "pullback",
+      "setup_subtype": "pullback_to_ema",
+      "setup_score": 45.6,
+      "global_score": 41.04,
+      "entry_ready": false,
+      "entry_readiness_reasons": [
+        "rebound_not_confirmed"
+      ],
+      "tradeability_class": "MARGINAL",
+      "execution_mode": "none",
+      "spread_pct": 0.11293054771315965,
+      "depth_bid_1pct_usd": 1510.2078457,
+      "depth_ask_1pct_usd": 2109.831467,
+      "slippage_bps_5k": 391.661226,
+      "slippage_bps_20k": null,
+      "risk_acceptable": false,
+      "market_cap_usd": 349409652.57699215,
+      "btc_regime": "RISK_OFF",
+      "flags": []
+    },
+    {
+      "rank": 9,
+      "symbol": "MXUSDT",
+      "coin_name": "MX Token",
+      "decision": "NO_TRADE",
+      "decision_reasons": [
+        "tradeability_marginal",
+        "risk_reward_unattractive",
+        "entry_not_confirmed",
+        "retest_not_reclaimed",
+        "entry_late"
+      ],
+      "entry_price_usdt": 1.4230308063255022,
+      "current_price_usdt": 1.4401,
+      "distance_to_entry_pct": 1.1994957240998305,
+      "entry_state": "late",
+      "stop_price_initial": 1.4091,
+      "stop_source": "invalidation",
+      "risk_pct_to_stop": 0.9789532498930054,
+      "target_1_price": 1.4369616126510043,
+      "target_2_price": 1.4508924189765064,
+      "target_3_price": 1.4648232253020086,
+      "rr_to_target_1": 1.0,
+      "rr_to_target_2": 2.0,
+      "best_setup_type": "reversal",
+      "setup_subtype": "reversal_base_reclaim",
+      "setup_score": 51.08,
+      "global_score": 40.864,
+      "entry_ready": false,
+      "entry_readiness_reasons": [
+        "retest_not_reclaimed"
+      ],
+      "tradeability_class": "MARGINAL",
+      "execution_mode": "none",
+      "spread_pct": 0.006943721140158246,
+      "depth_bid_1pct_usd": 31369.61802,
+      "depth_ask_1pct_usd": 33713.630278000004,
+      "slippage_bps_5k": 6.578662,
+      "slippage_bps_20k": 26.807158,
+      "risk_acceptable": false,
+      "market_cap_usd": 132160655.8102118,
+      "btc_regime": "RISK_OFF",
+      "flags": []
+    },
+    {
+      "rank": 10,
+      "symbol": "VVVUSDT",
+      "coin_name": "Venice Token",
+      "decision": "NO_TRADE",
+      "decision_reasons": [
+        "tradeability_marginal",
+        "risk_reward_unattractive",
+        "entry_chased"
+      ],
+      "entry_price_usdt": 23.74511119096731,
+      "current_price_usdt": 24.5113,
+      "distance_to_entry_pct": 3.226722346636768,
+      "entry_state": "chased",
+      "stop_price_initial": 16.7713,
+      "stop_source": "invalidation",
+      "risk_pct_to_stop": 29.36946108561565,
+      "target_1_price": 30.71892238193462,
+      "target_2_price": 37.69273357290193,
+      "target_3_price": 44.66654476386924,
+      "rr_to_target_1": 1.0,
+      "rr_to_target_2": 1.9999999999999996,
+      "best_setup_type": "reversal",
+      "setup_subtype": "reversal_base_reclaim",
+      "setup_score": 44.53,
+      "global_score": 35.624,
+      "entry_ready": true,
+      "entry_readiness_reasons": [],
+      "tradeability_class": "MARGINAL",
+      "execution_mode": "none",
+      "spread_pct": 0.1509920586338852,
+      "depth_bid_1pct_usd": 2099.208771,
+      "depth_ask_1pct_usd": 3449.722918,
+      "slippage_bps_5k": 79.288654,
+      "slippage_bps_20k": 95.125163,
+      "risk_acceptable": false,
+      "market_cap_usd": 1217867843.6846416,
+      "btc_regime": "RISK_OFF",
+      "flags": [
+        "low_liquidity"
+      ]
+    },
+    {
+      "rank": 11,
+      "symbol": "SPCXXUSDT",
+      "coin_name": "SpaceX tokenized stock (xStock)",
+      "decision": "NO_TRADE",
+      "decision_reasons": [
+        "tradeability_marginal",
+        "risk_reward_unattractive",
+        "insufficient_edge",
+        "entry_late"
+      ],
+      "entry_price_usdt": 135.3492306190402,
+      "current_price_usdt": 138.35,
+      "distance_to_entry_pct": 2.217056844161802,
+      "entry_state": "late",
+      "stop_price_initial": 134.31112965059782,
+      "stop_source": "invalidation",
+      "risk_pct_to_stop": 0.766979585842107,
+      "target_1_price": 136.3873315874826,
+      "target_2_price": 137.425432555925,
+      "target_3_price": 138.4635335243674,
+      "rr_to_target_1": 1.0,
+      "rr_to_target_2": 2.0,
+      "best_setup_type": "pullback",
+      "setup_subtype": "pullback_to_ema",
+      "setup_score": 37.23,
+      "global_score": 33.507,
+      "entry_ready": true,
+      "entry_readiness_reasons": [],
+      "tradeability_class": "MARGINAL",
+      "execution_mode": "none",
+      "spread_pct": 0.2170295883672017,
+      "depth_bid_1pct_usd": 14668.67305,
+      "depth_ask_1pct_usd": 8873.93748,
+      "slippage_bps_5k": 34.745074,
+      "slippage_bps_20k": 1108.590767,
+      "risk_acceptable": false,
+      "market_cap_usd": 82250984.20630099,
+      "btc_regime": "RISK_OFF",
+      "flags": [
+        "low_liquidity"
+      ]
+    },
+    {
+      "rank": 12,
+      "symbol": "APEPEUSDT",
+      "coin_name": "Ape and Pepe",
+      "decision": "NO_TRADE",
+      "decision_reasons": [
+        "tradeability_marginal",
+        "risk_reward_unattractive",
+        "entry_late"
+      ],
+      "entry_price_usdt": 1.441713689606623e-06,
+      "current_price_usdt": 1.4795e-06,
+      "distance_to_entry_pct": 2.6209302627685505,
+      "entry_state": "late",
+      "stop_price_initial": 9.945e-07,
+      "stop_source": "invalidation",
+      "risk_pct_to_stop": 31.019590979166402,
+      "target_1_price": 1.8889273792132462e-06,
+      "target_2_price": 2.3361410688198693e-06,
+      "target_3_price": 2.7833547584264924e-06,
+      "rr_to_target_1": 1.0,
+      "rr_to_target_2": 2.0,
+      "best_setup_type": "reversal",
+      "setup_subtype": "reversal_base_reclaim",
+      "setup_score": 40.51,
+      "global_score": 32.408,
+      "entry_ready": true,
+      "entry_readiness_reasons": [],
+      "tradeability_class": "MARGINAL",
+      "execution_mode": "none",
+      "spread_pct": 0.04055698256050055,
+      "depth_bid_1pct_usd": 30.2771459052,
+      "depth_ask_1pct_usd": 47.2859280219,
+      "slippage_bps_5k": null,
+      "slippage_bps_20k": null,
+      "risk_acceptable": false,
+      "market_cap_usd": 310265893.38451946,
+      "btc_regime": "RISK_OFF",
+      "flags": [
+        "low_liquidity"
+      ]
+    },
+    {
+      "rank": 13,
+      "symbol": "ELSAUSDT",
+      "coin_name": "HeyElsa",
+      "decision": "NO_TRADE",
+      "decision_reasons": [
+        "tradeability_marginal",
+        "risk_reward_unattractive",
+        "insufficient_edge",
+        "entry_late"
+      ],
+      "entry_price_usdt": 0.10306851833927676,
+      "current_price_usdt": 0.10509,
+      "distance_to_entry_pct": 1.9612988459473346,
+      "entry_state": "late",
+      "stop_price_initial": 0.0991290800473724,
+      "stop_source": "invalidation",
+      "risk_pct_to_stop": 3.8221547717768374,
+      "target_1_price": 0.10700795663118111,
+      "target_2_price": 0.11094739492308546,
+      "target_3_price": 0.11488683321498981,
+      "rr_to_target_1": 1.0,
+      "rr_to_target_2": 2.0,
+      "best_setup_type": "pullback",
+      "setup_subtype": "pullback_to_ema",
+      "setup_score": 35.2,
+      "global_score": 31.68,
+      "entry_ready": true,
+      "entry_readiness_reasons": [],
+      "tradeability_class": "MARGINAL",
+      "execution_mode": "none",
+      "spread_pct": 0.009516106009417255,
+      "depth_bid_1pct_usd": 1466.3473159,
+      "depth_ask_1pct_usd": 1366.3071558,
+      "slippage_bps_5k": 125.765927,
+      "slippage_bps_20k": 1093.491572,
+      "risk_acceptable": false,
+      "market_cap_usd": 26828188.58172493,
+      "btc_regime": "RISK_OFF",
+      "flags": [
+        "low_liquidity"
+      ]
+    },
+    {
+      "rank": 14,
+      "symbol": "HYPEUSDT",
+      "coin_name": "Hyperliquid",
+      "decision": "NO_TRADE",
+      "decision_reasons": [
+        "tradeability_marginal",
+        "insufficient_edge",
+        "entry_not_confirmed",
+        "retest_not_reclaimed",
+        "entry_too_early"
+      ],
+      "entry_price_usdt": 63.946486521656354,
+      "current_price_usdt": 61.07,
+      "distance_to_entry_pct": -4.498271411177834,
+      "entry_state": "early",
+      "stop_price_initial": 56.02,
+      "stop_source": "invalidation",
+      "risk_pct_to_stop": 12.395499663569378,
+      "target_1_price": 71.8729730433127,
+      "target_2_price": 79.79945956496906,
+      "target_3_price": 87.72594608662541,
+      "rr_to_target_1": 0.9999999999999991,
+      "rr_to_target_2": 2.0,
+      "best_setup_type": "reversal",
+      "setup_subtype": "reversal_base_reclaim",
+      "setup_score": 37.06,
+      "global_score": 29.648,
+      "entry_ready": false,
+      "entry_readiness_reasons": [
+        "retest_not_reclaimed"
+      ],
+      "tradeability_class": "MARGINAL",
+      "execution_mode": "none",
+      "spread_pct": 0.11459441761479953,
+      "depth_bid_1pct_usd": 21127.6465,
+      "depth_ask_1pct_usd": 15198.3547,
+      "slippage_bps_5k": 30.683984,
+      "slippage_bps_20k": 62.084094,
+      "risk_acceptable": true,
+      "market_cap_usd": 15291830920.043243,
+      "btc_regime": "RISK_OFF",
+      "flags": []
+    },
+    {
+      "rank": 15,
+      "symbol": "SENTUSDT",
+      "coin_name": "Sentient",
+      "decision": "NO_TRADE",
+      "decision_reasons": [
+        "tradeability_marginal",
+        "risk_reward_unattractive",
+        "insufficient_edge",
+        "entry_chased"
+      ],
+      "entry_price_usdt": 0.022288639272527135,
+      "current_price_usdt": 0.02413,
+      "distance_to_entry_pct": 8.26143177678198,
+      "entry_state": "chased",
+      "stop_price_initial": 0.0153,
+      "stop_source": "invalidation",
+      "risk_pct_to_stop": 31.355163440333023,
+      "target_1_price": 0.02927727854505427,
+      "target_2_price": 0.03626591781758141,
+      "target_3_price": 0.043254557090108545,
+      "rr_to_target_1": 0.9999999999999998,
+      "rr_to_target_2": 2.0,
+      "best_setup_type": "reversal",
+      "setup_subtype": "reversal_base_reclaim",
+      "setup_score": 35.47,
+      "global_score": 28.376,
+      "entry_ready": true,
+      "entry_readiness_reasons": [],
+      "tradeability_class": "MARGINAL",
+      "execution_mode": "none",
+      "spread_pct": 0.041399296211962706,
+      "depth_bid_1pct_usd": 1819.4684519000002,
+      "depth_ask_1pct_usd": 138753.7684029,
+      "slippage_bps_5k": 31.552331,
+      "slippage_bps_20k": 34.279887,
+      "risk_acceptable": false,
+      "market_cap_usd": 174421140.36631355,
+      "btc_regime": "RISK_OFF",
+      "flags": [
+        "low_liquidity"
+      ]
+    },
+    {
+      "rank": 16,
+      "symbol": "QQQONUSDT",
+      "coin_name": "Invesco QQQ Tokenized ETF (Ondo)",
+      "decision": "NO_TRADE",
+      "decision_reasons": [
+        "tradeability_marginal",
+        "insufficient_edge",
+        "entry_not_confirmed",
+        "retest_not_reclaimed",
+        "entry_too_early"
+      ],
+      "entry_price_usdt": 657.2927125461921,
+      "current_price_usdt": 637.64,
+      "distance_to_entry_pct": -2.989948339768178,
+      "entry_state": "early",
+      "stop_price_initial": 608.31,
+      "stop_source": "invalidation",
+      "risk_pct_to_stop": 7.45219163566336,
+      "target_1_price": 706.2754250923842,
+      "target_2_price": 755.2581376385764,
+      "target_3_price": 804.2408501847685,
+      "rr_to_target_1": 1.0,
+      "rr_to_target_2": 2.0,
+      "best_setup_type": "reversal",
+      "setup_subtype": "reversal_base_reclaim",
+      "setup_score": 32.45,
+      "global_score": 25.96,
+      "entry_ready": false,
+      "entry_readiness_reasons": [
+        "retest_not_reclaimed"
+      ],
+      "tradeability_class": "MARGINAL",
+      "execution_mode": "none",
+      "spread_pct": 0.44455964246723384,
+      "depth_bid_1pct_usd": 2.54068,
+      "depth_ask_1pct_usd": 632242.25255,
+      "slippage_bps_5k": 60.008015,
+      "slippage_bps_20k": 60.066685,
+      "risk_acceptable": true,
+      "market_cap_usd": 42895715.18382227,
+      "btc_regime": "RISK_OFF",
+      "flags": [
+        "low_liquidity"
+      ]
+    },
+    {
+      "rank": 17,
+      "symbol": "GOOGLXUSDT",
+      "coin_name": "Alphabet tokenized stock (xStock)",
+      "decision": "NO_TRADE",
+      "decision_reasons": [
+        "tradeability_marginal",
+        "insufficient_edge",
+        "entry_not_confirmed",
+        "retest_not_reclaimed",
+        "entry_too_early"
+      ],
+      "entry_price_usdt": 285.8136737376636,
+      "current_price_usdt": 272.97,
+      "distance_to_entry_pct": -4.493722630447772,
+      "entry_state": "early",
+      "stop_price_initial": 263.79,
+      "stop_source": "invalidation",
+      "risk_pct_to_stop": 7.705605351085536,
+      "target_1_price": 307.83734747532714,
+      "target_2_price": 329.8610212129907,
+      "target_3_price": 351.88469495065425,
+      "rr_to_target_1": 1.0,
+      "rr_to_target_2": 2.0,
+      "best_setup_type": "reversal",
+      "setup_subtype": "reversal_base_reclaim",
+      "setup_score": 32.22,
+      "global_score": 25.776,
+      "entry_ready": false,
+      "entry_readiness_reasons": [
+        "retest_not_reclaimed"
+      ],
+      "tradeability_class": "MARGINAL",
+      "execution_mode": "none",
+      "spread_pct": 0.3294289897510898,
+      "depth_bid_1pct_usd": 5873.12447,
+      "depth_ask_1pct_usd": 7469.615269999999,
+      "slippage_bps_5k": 22.816355,
+      "slippage_bps_20k": 1397.258855,
+      "risk_acceptable": true,
+      "market_cap_usd": 62479267.52293023,
+      "btc_regime": "RISK_OFF",
+      "flags": [
+        "low_liquidity"
+      ]
+    },
+    {
+      "rank": 18,
+      "symbol": "APEUSDT",
+      "coin_name": "ApeCoin",
+      "decision": "NO_TRADE",
+      "decision_reasons": [
+        "tradeability_marginal",
+        "risk_reward_unattractive",
+        "insufficient_edge",
+        "entry_not_confirmed",
+        "retest_not_reclaimed",
+        "entry_too_early"
+      ],
+      "entry_price_usdt": 0.058646811344696854,
+      "current_price_usdt": 0.0505,
+      "distance_to_entry_pct": -13.891311663670747,
+      "entry_state": "early",
+      "stop_price_initial": 0.043206313365479435,
+      "stop_source": "atr_fallback",
+      "risk_pct_to_stop": 26.327941153468405,
+      "target_1_price": 0.07408730932391427,
+      "target_2_price": 0.0895278073031317,
+      "target_3_price": 0.10496830528234911,
+      "rr_to_target_1": 1.0,
+      "rr_to_target_2": 2.0000000000000004,
+      "best_setup_type": "reversal",
+      "setup_subtype": "reversal_base_reclaim",
+      "setup_score": 30.0,
+      "global_score": 24.0,
+      "entry_ready": false,
+      "entry_readiness_reasons": [
+        "retest_not_reclaimed"
+      ],
+      "tradeability_class": "MARGINAL",
+      "execution_mode": "none",
+      "spread_pct": 0.11904761904762796,
+      "depth_bid_1pct_usd": 8676.3576282,
+      "depth_ask_1pct_usd": 2648.5110704,
+      "slippage_bps_5k": 2343.638326,
+      "slippage_bps_20k": 14056.159706,
+      "risk_acceptable": false,
+      "market_cap_usd": 50158372.596815966,
+      "btc_regime": "RISK_OFF",
+      "flags": []
+    },
+    {
+      "rank": 19,
+      "symbol": "TELUSDT",
+      "coin_name": "Telcoin",
+      "decision": "NO_TRADE",
+      "decision_reasons": [
+        "tradeability_marginal",
+        "risk_reward_unattractive",
+        "insufficient_edge",
+        "entry_not_confirmed",
+        "rebound_not_confirmed",
+        "entry_too_early"
+      ],
+      "entry_price_usdt": 0.0019430535225683659,
+      "current_price_usdt": 0.001471,
+      "distance_to_entry_pct": -24.29441685910928,
+      "entry_state": "early",
+      "stop_price_initial": 0.0019321001715977928,
+      "stop_source": "invalidation",
+      "risk_pct_to_stop": 0.5637184381876801,
+      "target_1_price": 0.001954006873538939,
+      "target_2_price": 0.001964960224509512,
+      "target_3_price": 0.001975913575480085,
+      "rr_to_target_1": 1.0,
+      "rr_to_target_2": 2.0,
+      "best_setup_type": "pullback",
+      "setup_subtype": "pullback_to_ema",
+      "setup_score": 25.6,
+      "global_score": 23.04,
+      "entry_ready": false,
+      "entry_readiness_reasons": [
+        "rebound_not_confirmed"
+      ],
+      "tradeability_class": "MARGINAL",
+      "execution_mode": "none",
+      "spread_pct": 0.06800408024482371,
+      "depth_bid_1pct_usd": 153.83386915,
+      "depth_ask_1pct_usd": 132.48594729,
+      "slippage_bps_5k": 846.862167,
+      "slippage_bps_20k": 5570.113082,
+      "risk_acceptable": false,
+      "market_cap_usd": 137521590.8953082,
+      "btc_regime": "RISK_OFF",
+      "flags": [
+        "low_liquidity"
+      ]
+    },
+    {
+      "rank": 20,
+      "symbol": "BSVUSDT",
+      "coin_name": "Bitcoin SV",
+      "decision": "NO_TRADE",
+      "decision_reasons": [
+        "tradeability_marginal",
+        "insufficient_edge",
+        "entry_not_confirmed",
+        "retest_not_reclaimed",
+        "entry_chased"
+      ],
+      "entry_price_usdt": 14.131388589233051,
+      "current_price_usdt": 14.59,
+      "distance_to_entry_pct": 3.2453386153174835,
+      "entry_state": "chased",
+      "stop_price_initial": 13.18,
+      "stop_source": "invalidation",
+      "risk_pct_to_stop": 6.732449420844111,
+      "target_1_price": 15.082777178466102,
+      "target_2_price": 16.034165767699154,
+      "target_3_price": 16.985554356932205,
+      "rr_to_target_1": 1.0,
+      "rr_to_target_2": 2.0,
+      "best_setup_type": "reversal",
+      "setup_subtype": "reversal_base_reclaim",
+      "setup_score": 28.54,
+      "global_score": 22.832,
+      "entry_ready": false,
+      "entry_readiness_reasons": [
+        "retest_not_reclaimed"
+      ],
+      "tradeability_class": "MARGINAL",
+      "execution_mode": "none",
+      "spread_pct": 0.20569077819677312,
+      "depth_bid_1pct_usd": 11928.7572108,
+      "depth_ask_1pct_usd": 11327.4458456,
+      "slippage_bps_5k": 32.892134,
+      "slippage_bps_20k": 87.977685,
+      "risk_acceptable": true,
+      "market_cap_usd": 294129409.9672356,
+      "btc_regime": "RISK_OFF",
+      "flags": [
+        "low_liquidity"
+      ]
+    }
+  ],
+  "run_manifest": {
+    "run_id": "2026-12-10_1796931346194",
+    "timestamp_utc": "2026-12-10T19:35:46Z",
+    "config_hash": "aadf6b23583ab0808138df77404507492a41b13d29851e11565de4e92efd5967",
+    "canonical_schema_version": "6.3.0",
+    "feature_flags": {
+      "decision_enabled": true,
+      "risk_enabled": true,
+      "tradeability_enabled": true,
+      "btc_regime_enabled": true,
+      "breakout_scoring_enabled": true,
+      "pullback_scoring_enabled": true,
+      "reversal_scoring_enabled": true,
+      "mexc_enabled": true,
+      "shadow_mode_parallel": true
+    },
+    "pipeline_paths": {
+      "shadow_mode": "parallel",
+      "legacy_path_enabled": true,
+      "new_path_enabled": true,
+      "primary_path": "new",
+      "primary_path_source": "config"
+    },
+    "counts_per_stage": {
+      "universe": 1209,
+      "filtered": 342,
+      "shortlist": 126,
+      "orderbook_requested": 200,
+      "orderbook_selected": 200,
+      "tradeability_passed": 126,
+      "tradeability_stopped": 74,
+      "ohlcv_symbols": 124,
+      "features": 124,
+      "reversal_scored": 122,
+      "breakout_scored": 0,
+      "pullback_scored": 124,
+      "global_top20": 20,
+      "legacy_path_enabled": 1,
+      "new_path_enabled": 1,
+      "trade_candidates": 20
+    },
+    "shortlist_size_used": 200,
+    "orderbook_top_k_used": 200,
+    "data_freshness": {
+      "exchange_info_ts_utc": "2026-12-10T19:35:46Z",
+      "tickers_24h_ts_utc": "2026-12-10T19:35:46Z",
+      "market_cap_listings_ts_utc": "2026-12-10T19:35:46Z",
+      "asof_iso_utc": "2026-12-10T19:35:46Z",
+      "asof_ts_ms": 1796931346194
+    },
+    "warnings": [
+      "tradeability_gate_stopped_symbols"
+    ],
+    "duration_seconds": 62.620385897999995
+  },
+  "btc_regime": {
+    "state": "RISK_OFF",
+    "multiplier_risk_on": 1.0,
+    "multiplier_risk_off": 0.85,
+    "checks": {
+      "close_gt_ema50": false,
+      "ema20_gt_ema50": false
+    }
+  }
+}
